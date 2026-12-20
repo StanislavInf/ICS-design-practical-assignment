@@ -1,0 +1,302 @@
+<?xml version='1.0' encoding='utf-8'?>
+<uml:Model xmlns:uml="http://www.omg.org/spec/UML/20161101" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmi:id="games" name="Подбор видеоигр">
+  <packagedElement xmi:id="player" xmi:type="uml:Actor" name="Игрок" />
+  <packagedElement xmi:id="admin" xmi:type="uml:Actor" name="Администратор" />
+  <packagedElement xmi:id="UC1" xmi:type="uml:UseCase" name="Получить подборку для своих платформ" />
+  <packagedElement xmi:id="UC4" xmi:type="uml:UseCase" name="Импортировать издания и отзывы" />
+  <packagedElement xmi:id="UC2" xmi:type="uml:UseCase" name="Открыть карточку игры" />
+  <packagedElement xmi:id="UC5" xmi:type="uml:UseCase" name="Изменить каталог изданий" />
+  <packagedElement xmi:id="UC3" xmi:type="uml:UseCase" name="Оценить издание игры">
+    <extensionPoint xmi:id="ep_review" xmi:type="uml:ExtensionPoint" name="При добавлении текста" />
+  </packagedElement>
+  <packagedElement xmi:id="UC6" xmi:type="uml:UseCase" name="Сформировать отчёт за период">
+    <include xmi:id="include1" xmi:type="uml:Include" addition="Period" />
+  </packagedElement>
+  <packagedElement xmi:id="Review" xmi:type="uml:UseCase" name="Добавить текст отзыва">
+    <extend xmi:id="ext1" xmi:type="uml:Extend" extendedCase="UC3" extensionLocation="ep_review">
+      <condition xmi:id="reviewCond" xmi:type="uml:Constraint" name="есть текст">
+        <specification xmi:id="reviewExpr" xmi:type="uml:OpaqueExpression">
+          <body>есть текст</body>
+        </specification>
+      </condition>
+    </extend>
+  </packagedElement>
+  <packagedElement xmi:id="Period" xmi:type="uml:UseCase" name="Выбрать вид отчёта и период" />
+  <packagedElement xmi:id="assoc0" xmi:type="uml:Association" memberEnd="assoc0a assoc0b">
+    <ownedEnd xmi:id="assoc0a" xmi:type="uml:Property" type="player" association="assoc0" />
+    <ownedEnd xmi:id="assoc0b" xmi:type="uml:Property" type="UC1" association="assoc0" />
+  </packagedElement>
+  <packagedElement xmi:id="assoc1" xmi:type="uml:Association" memberEnd="assoc1a assoc1b">
+    <ownedEnd xmi:id="assoc1a" xmi:type="uml:Property" type="admin" association="assoc1" />
+    <ownedEnd xmi:id="assoc1b" xmi:type="uml:Property" type="UC4" association="assoc1" />
+  </packagedElement>
+  <packagedElement xmi:id="assoc2" xmi:type="uml:Association" memberEnd="assoc2a assoc2b">
+    <ownedEnd xmi:id="assoc2a" xmi:type="uml:Property" type="player" association="assoc2" />
+    <ownedEnd xmi:id="assoc2b" xmi:type="uml:Property" type="UC2" association="assoc2" />
+  </packagedElement>
+  <packagedElement xmi:id="assoc3" xmi:type="uml:Association" memberEnd="assoc3a assoc3b">
+    <ownedEnd xmi:id="assoc3a" xmi:type="uml:Property" type="admin" association="assoc3" />
+    <ownedEnd xmi:id="assoc3b" xmi:type="uml:Property" type="UC5" association="assoc3" />
+  </packagedElement>
+  <packagedElement xmi:id="assoc4" xmi:type="uml:Association" memberEnd="assoc4a assoc4b">
+    <ownedEnd xmi:id="assoc4a" xmi:type="uml:Property" type="player" association="assoc4" />
+    <ownedEnd xmi:id="assoc4b" xmi:type="uml:Property" type="UC3" association="assoc4" />
+  </packagedElement>
+  <packagedElement xmi:id="assoc5" xmi:type="uml:Association" memberEnd="assoc5a assoc5b">
+    <ownedEnd xmi:id="assoc5a" xmi:type="uml:Property" type="admin" association="assoc5" />
+    <ownedEnd xmi:id="assoc5b" xmi:type="uml:Property" type="UC6" association="assoc5" />
+  </packagedElement>
+  <packagedElement xmi:id="D1" xmi:type="uml:Activity" name="Выбор по общему рейтингу • AS-IS">
+    <group xmi:id="D1_lane0" xmi:type="uml:ActivityPartition" name="Игрок" node="D1_start D1_S1 D1_m D1_S3 D1_S5 D1_d D1_S6 D1_end D1_quit" />
+    <group xmi:id="D1_lane1" xmi:type="uml:ActivityPartition" name="Игровой сервис" node="D1_S2 D1_S4" />
+    <node xmi:id="D1_start" xmi:type="uml:InitialNode" name="start" inPartition="D1_lane0" />
+    <node xmi:id="D1_S1" xmi:type="uml:OpaqueAction" name="S1   Открыть главную" inPartition="D1_lane0" />
+    <node xmi:id="D1_S2" xmi:type="uml:OpaqueAction" name="S2   Показать общий рейтинг" inPartition="D1_lane1" />
+    <node xmi:id="D1_m" xmi:type="uml:MergeNode" name="m" inPartition="D1_lane0" />
+    <node xmi:id="D1_S3" xmi:type="uml:OpaqueAction" name="S3   Выбрать игру из списка" inPartition="D1_lane0" />
+    <node xmi:id="D1_S4" xmi:type="uml:OpaqueAction" name="S4   Открыть карточку с отзывами и оценками" inPartition="D1_lane1" />
+    <node xmi:id="D1_S5" xmi:type="uml:OpaqueAction" name="S5   Проверить платформу и свои прошлые оценки" inPartition="D1_lane0" />
+    <node xmi:id="D1_d" xmi:type="uml:DecisionNode" name="d" inPartition="D1_lane0" />
+    <node xmi:id="D1_S6" xmi:type="uml:OpaqueAction" name="S6   Выбрать подходящую игру" inPartition="D1_lane0" />
+    <node xmi:id="D1_end" xmi:type="uml:ActivityFinalNode" name="end" inPartition="D1_lane0" />
+    <node xmi:id="D1_quit" xmi:type="uml:ActivityFinalNode" name="quit" inPartition="D1_lane0" />
+    <edge xmi:id="D1_f0" xmi:type="uml:ControlFlow" source="D1_start" target="D1_S1" />
+    <edge xmi:id="D1_f1" xmi:type="uml:ControlFlow" source="D1_S1" target="D1_S2" />
+    <edge xmi:id="D1_f2" xmi:type="uml:ControlFlow" source="D1_S2" target="D1_m" />
+    <edge xmi:id="D1_f3" xmi:type="uml:ControlFlow" source="D1_m" target="D1_S3" />
+    <edge xmi:id="D1_f4" xmi:type="uml:ControlFlow" source="D1_S3" target="D1_S4" />
+    <edge xmi:id="D1_f5" xmi:type="uml:ControlFlow" source="D1_S4" target="D1_S5" />
+    <edge xmi:id="D1_f6" xmi:type="uml:ControlFlow" source="D1_S5" target="D1_d" />
+    <edge xmi:id="D1_f7" xmi:type="uml:ControlFlow" source="D1_d" target="D1_S6">
+      <guard xmi:id="D1_f7g" xmi:type="uml:OpaqueExpression" name="подходит">
+        <body>подходит</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D1_f8" xmi:type="uml:ControlFlow" source="D1_d" target="D1_m">
+      <guard xmi:id="D1_f8g" xmi:type="uml:OpaqueExpression" name="искать ещё">
+        <body>искать ещё</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D1_f9" xmi:type="uml:ControlFlow" source="D1_d" target="D1_quit">
+      <guard xmi:id="D1_f9g" xmi:type="uml:OpaqueExpression" name="выйти">
+        <body>выйти</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D1_f10" xmi:type="uml:ControlFlow" source="D1_S6" target="D1_end" />
+  </packagedElement>
+  <packagedElement xmi:id="D2" xmi:type="uml:Activity" name="Подбор и оценка • TO-BE">
+    <group xmi:id="D2_lane0" xmi:type="uml:ActivityPartition" name="Игрок" node="D2_start D2_U1 D2_U9 D2_retry D2_U2 D2_empty D2_v D2_leave D2_U3 D2_rate D2_skip D2_R1 D2_U4 D2_err" />
+    <group xmi:id="D2_lane1" xmi:type="uml:ActivityPartition" name="Игровой сервис" node="D2_A1 D2_h D2_A0 D2_c D2_A7 D2_A8 D2_R2 D2_ok D2_R3 D2_end" />
+    <node xmi:id="D2_start" xmi:type="uml:InitialNode" name="start" inPartition="D2_lane0" />
+    <node xmi:id="D2_U1" xmi:type="uml:OpaqueAction" name="U1   Выбрать платформы и запросить подборку" inPartition="D2_lane0" />
+    <node xmi:id="D2_A1" xmi:type="uml:OpaqueAction" name="A1   Получить платформы и историю оценок" inPartition="D2_lane1" />
+    <node xmi:id="D2_h" xmi:type="uml:DecisionNode" name="h" inPartition="D2_lane1" />
+    <node xmi:id="D2_U9" xmi:type="uml:OpaqueAction" name="U9   Получить сообщение «История недоступна»" inPartition="D2_lane0" />
+    <node xmi:id="D2_retry" xmi:type="uml:ActivityFinalNode" name="retry" inPartition="D2_lane0" />
+    <node xmi:id="D2_A0" xmi:type="uml:CallBehaviorAction" name="A0   Сформировать список игр по схеме D3" inPartition="D2_lane1" behavior="D3" />
+    <node xmi:id="D2_c" xmi:type="uml:DecisionNode" name="c" inPartition="D2_lane1" />
+    <node xmi:id="D2_U2" xmi:type="uml:OpaqueAction" name="U2   Увидеть сообщение «Нет подходящих игр»" inPartition="D2_lane0" />
+    <node xmi:id="D2_empty" xmi:type="uml:ActivityFinalNode" name="empty" inPartition="D2_lane0" />
+    <node xmi:id="D2_A7" xmi:type="uml:OpaqueAction" name="A7   Показать подборку и учесть показы игр" inPartition="D2_lane1" />
+    <node xmi:id="D2_v" xmi:type="uml:DecisionNode" name="v" inPartition="D2_lane0" />
+    <node xmi:id="D2_leave" xmi:type="uml:ActivityFinalNode" name="leave" inPartition="D2_lane0" />
+    <node xmi:id="D2_U3" xmi:type="uml:OpaqueAction" name="U3   Выбрать игру" inPartition="D2_lane0" />
+    <node xmi:id="D2_A8" xmi:type="uml:OpaqueAction" name="A8   Открыть карточку с рейтингом и отзывами" inPartition="D2_lane1" />
+    <node xmi:id="D2_rate" xmi:type="uml:DecisionNode" name="rate" inPartition="D2_lane0" />
+    <node xmi:id="D2_skip" xmi:type="uml:ActivityFinalNode" name="skip" inPartition="D2_lane0" />
+    <node xmi:id="D2_R1" xmi:type="uml:OpaqueAction" name="R1   Отправить балл и отзыв по желанию" inPartition="D2_lane0" />
+    <node xmi:id="D2_R2" xmi:type="uml:OpaqueAction" name="R2   Проверить издание и диапазон оценки" inPartition="D2_lane1" />
+    <node xmi:id="D2_ok" xmi:type="uml:DecisionNode" name="ok" inPartition="D2_lane1" />
+    <node xmi:id="D2_U4" xmi:type="uml:OpaqueAction" name="U4   Получить сообщение об ошибке ввода" inPartition="D2_lane0" />
+    <node xmi:id="D2_R3" xmi:type="uml:OpaqueAction" name="R3   Сохранить оценку и отзыв, обновить профиль" inPartition="D2_lane1" />
+    <node xmi:id="D2_err" xmi:type="uml:ActivityFinalNode" name="err" inPartition="D2_lane0" />
+    <node xmi:id="D2_end" xmi:type="uml:ActivityFinalNode" name="end" inPartition="D2_lane1" />
+    <edge xmi:id="D2_f0" xmi:type="uml:ControlFlow" source="D2_start" target="D2_U1" />
+    <edge xmi:id="D2_f1" xmi:type="uml:ControlFlow" source="D2_U1" target="D2_A1" />
+    <edge xmi:id="D2_f2" xmi:type="uml:ControlFlow" source="D2_A1" target="D2_h" />
+    <edge xmi:id="D2_f3" xmi:type="uml:ControlFlow" source="D2_h" target="D2_U9">
+      <guard xmi:id="D2_f3g" xmi:type="uml:OpaqueExpression" name="ошибка чтения">
+        <body>ошибка чтения</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D2_f4" xmi:type="uml:ControlFlow" source="D2_U9" target="D2_retry" />
+    <edge xmi:id="D2_f5" xmi:type="uml:ControlFlow" source="D2_h" target="D2_A0">
+      <guard xmi:id="D2_f5g" xmi:type="uml:OpaqueExpression" name="успех">
+        <body>успех</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D2_f6" xmi:type="uml:ControlFlow" source="D2_A0" target="D2_c" />
+    <edge xmi:id="D2_f7" xmi:type="uml:ControlFlow" source="D2_c" target="D2_U2">
+      <guard xmi:id="D2_f7g" xmi:type="uml:OpaqueExpression" name="пусто">
+        <body>пусто</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D2_f8" xmi:type="uml:ControlFlow" source="D2_U2" target="D2_empty" />
+    <edge xmi:id="D2_f9" xmi:type="uml:ControlFlow" source="D2_c" target="D2_A7">
+      <guard xmi:id="D2_f9g" xmi:type="uml:OpaqueExpression" name="есть игры">
+        <body>есть игры</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D2_f10" xmi:type="uml:ControlFlow" source="D2_A7" target="D2_v" />
+    <edge xmi:id="D2_f11" xmi:type="uml:ControlFlow" source="D2_v" target="D2_leave">
+      <guard xmi:id="D2_f11g" xmi:type="uml:OpaqueExpression" name="выйти">
+        <body>выйти</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D2_f12" xmi:type="uml:ControlFlow" source="D2_v" target="D2_U3">
+      <guard xmi:id="D2_f12g" xmi:type="uml:OpaqueExpression" name="к игре">
+        <body>к игре</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D2_f13" xmi:type="uml:ControlFlow" source="D2_U3" target="D2_A8" />
+    <edge xmi:id="D2_f14" xmi:type="uml:ControlFlow" source="D2_A8" target="D2_rate" />
+    <edge xmi:id="D2_f15" xmi:type="uml:ControlFlow" source="D2_rate" target="D2_skip">
+      <guard xmi:id="D2_f15g" xmi:type="uml:OpaqueExpression" name="без оценки">
+        <body>без оценки</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D2_f16" xmi:type="uml:ControlFlow" source="D2_rate" target="D2_R1">
+      <guard xmi:id="D2_f16g" xmi:type="uml:OpaqueExpression" name="оценить">
+        <body>оценить</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D2_f17" xmi:type="uml:ControlFlow" source="D2_R1" target="D2_R2" />
+    <edge xmi:id="D2_f18" xmi:type="uml:ControlFlow" source="D2_R2" target="D2_ok" />
+    <edge xmi:id="D2_f19" xmi:type="uml:ControlFlow" source="D2_ok" target="D2_U4">
+      <guard xmi:id="D2_f19g" xmi:type="uml:OpaqueExpression" name="ошибка">
+        <body>ошибка</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D2_f20" xmi:type="uml:ControlFlow" source="D2_ok" target="D2_R3">
+      <guard xmi:id="D2_f20g" xmi:type="uml:OpaqueExpression" name="верно">
+        <body>верно</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D2_f21" xmi:type="uml:ControlFlow" source="D2_R3" target="D2_end" />
+    <edge xmi:id="D2_f22" xmi:type="uml:ControlFlow" source="D2_U4" target="D2_err" />
+  </packagedElement>
+  <packagedElement xmi:id="D3" xmi:type="uml:Activity" name="Детализация A0 • TO-BE">
+    <group xmi:id="D3_lane0" xmi:type="uml:ActivityPartition" name="ИУС. Правила подбора" node="D3_start D3_A2 D3_n D3_h D3_m D3_A4 D3_out D3_A6 D3_end" />
+    <group xmi:id="D3_lane1" xmi:type="uml:ActivityPartition" name="ИУС. Персонализация" node="D3_B0 D3_empty D3_A3 D3_r D3_A5" />
+    <node xmi:id="D3_start" xmi:type="uml:InitialNode" name="start" inPartition="D3_lane0" />
+    <node xmi:id="D3_A2" xmi:type="uml:OpaqueAction" name="A2   Отобрать по платформе, исключить оценённые игры, объединить издания" inPartition="D3_lane0" />
+    <node xmi:id="D3_n" xmi:type="uml:DecisionNode" name="n" inPartition="D3_lane0" />
+    <node xmi:id="D3_B0" xmi:type="uml:OpaqueAction" name="B0   Пропустить ранжирование и вернуть пустой список" inPartition="D3_lane1" />
+    <node xmi:id="D3_empty" xmi:type="uml:ActivityFinalNode" name="empty" inPartition="D3_lane1" />
+    <node xmi:id="D3_h" xmi:type="uml:DecisionNode" name="h" inPartition="D3_lane0" />
+    <node xmi:id="D3_A3" xmi:type="uml:OpaqueAction" name="A3   Сопоставить оценки игроков и рассчитать баллы игр" inPartition="D3_lane1" />
+    <node xmi:id="D3_r" xmi:type="uml:DecisionNode" name="r" inPartition="D3_lane1" />
+    <node xmi:id="D3_m" xmi:type="uml:MergeNode" name="m" inPartition="D3_lane0" />
+    <node xmi:id="D3_A4" xmi:type="uml:OpaqueAction" name="A4   Упорядочить по числу оценивших за всё время. Записать причину выбора" inPartition="D3_lane0" />
+    <node xmi:id="D3_A5" xmi:type="uml:OpaqueAction" name="A5   Упорядочить по баллу. При равенстве учесть популярность" inPartition="D3_lane1" />
+    <node xmi:id="D3_out" xmi:type="uml:MergeNode" name="out" inPartition="D3_lane0" />
+    <node xmi:id="D3_A6" xmi:type="uml:OpaqueAction" name="A6   Выбрать до 10 игр, подготовить пояснения" inPartition="D3_lane0" />
+    <node xmi:id="D3_end" xmi:type="uml:ActivityFinalNode" name="end" inPartition="D3_lane0" />
+    <edge xmi:id="D3_f0" xmi:type="uml:ControlFlow" source="D3_start" target="D3_A2" />
+    <edge xmi:id="D3_f1" xmi:type="uml:ControlFlow" source="D3_A2" target="D3_n" />
+    <edge xmi:id="D3_f2" xmi:type="uml:ControlFlow" source="D3_n" target="D3_B0">
+      <guard xmi:id="D3_f2g" xmi:type="uml:OpaqueExpression" name="нет игр">
+        <body>нет игр</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D3_f3" xmi:type="uml:ControlFlow" source="D3_B0" target="D3_empty" />
+    <edge xmi:id="D3_f4" xmi:type="uml:ControlFlow" source="D3_n" target="D3_h">
+      <guard xmi:id="D3_f4g" xmi:type="uml:OpaqueExpression" name="есть игры">
+        <body>есть игры</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D3_f5" xmi:type="uml:ControlFlow" source="D3_h" target="D3_A3">
+      <guard xmi:id="D3_f5g" xmi:type="uml:OpaqueExpression" name="есть профиль">
+        <body>есть профиль</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D3_f6" xmi:type="uml:ControlFlow" source="D3_h" target="D3_m">
+      <guard xmi:id="D3_f6g" xmi:type="uml:OpaqueExpression" name="нет профиля">
+        <body>нет профиля</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D3_f7" xmi:type="uml:ControlFlow" source="D3_A3" target="D3_r" />
+    <edge xmi:id="D3_f8" xmi:type="uml:ControlFlow" source="D3_r" target="D3_m">
+      <guard xmi:id="D3_f8g" xmi:type="uml:OpaqueExpression" name="нет баллов">
+        <body>нет баллов</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D3_f9" xmi:type="uml:ControlFlow" source="D3_r" target="D3_A5">
+      <guard xmi:id="D3_f9g" xmi:type="uml:OpaqueExpression" name="баллы получены">
+        <body>баллы получены</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D3_f10" xmi:type="uml:ControlFlow" source="D3_m" target="D3_A4" />
+    <edge xmi:id="D3_f11" xmi:type="uml:ControlFlow" source="D3_A4" target="D3_out" />
+    <edge xmi:id="D3_f12" xmi:type="uml:ControlFlow" source="D3_A5" target="D3_out" />
+    <edge xmi:id="D3_f13" xmi:type="uml:ControlFlow" source="D3_out" target="D3_A6" />
+    <edge xmi:id="D3_f14" xmi:type="uml:ControlFlow" source="D3_A6" target="D3_end" />
+  </packagedElement>
+  <packagedElement xmi:id="D4" xmi:type="uml:Activity" name="Каталог и отчёты • TO-BE">
+    <group xmi:id="D4_lane0" xmi:type="uml:ActivityPartition" name="Администратор" node="D4_start D4_a D4_C1 D4_C4 D4_bad D4_T1 D4_result D4_V1 D4_done" />
+    <group xmi:id="D4_lane1" xmi:type="uml:ActivityPartition" name="Игровой сервис" node="D4_C2 D4_b D4_C3 D4_saved D4_t D4_T2 D4_T3 D4_T4" />
+    <node xmi:id="D4_start" xmi:type="uml:InitialNode" name="start" inPartition="D4_lane0" />
+    <node xmi:id="D4_a" xmi:type="uml:DecisionNode" name="a" inPartition="D4_lane0" />
+    <node xmi:id="D4_C1" xmi:type="uml:OpaqueAction" name="C1   Проверить импорт или изменить издание" inPartition="D4_lane0" />
+    <node xmi:id="D4_C2" xmi:type="uml:OpaqueAction" name="C2   Проверить товар, издание, платформу и отзывы" inPartition="D4_lane1" />
+    <node xmi:id="D4_b" xmi:type="uml:DecisionNode" name="b" inPartition="D4_lane1" />
+    <node xmi:id="D4_C4" xmi:type="uml:OpaqueAction" name="C4   Проверить причину отклонения записи" inPartition="D4_lane0" />
+    <node xmi:id="D4_C3" xmi:type="uml:OpaqueAction" name="C3   Обновить каталог, принять связанные отзывы" inPartition="D4_lane1" />
+    <node xmi:id="D4_bad" xmi:type="uml:ActivityFinalNode" name="bad" inPartition="D4_lane0" />
+    <node xmi:id="D4_saved" xmi:type="uml:ActivityFinalNode" name="saved" inPartition="D4_lane1" />
+    <node xmi:id="D4_T1" xmi:type="uml:OpaqueAction" name="T1   Задать вид отчёта и период" inPartition="D4_lane0" />
+    <node xmi:id="D4_t" xmi:type="uml:DecisionNode" name="t" inPartition="D4_lane1" />
+    <node xmi:id="D4_T2" xmi:type="uml:OpaqueAction" name="T2   Подсчитать игроков по платформам" inPartition="D4_lane1" />
+    <node xmi:id="D4_T3" xmi:type="uml:OpaqueAction" name="T3   Рассчитать число оценок и средний балл по играм" inPartition="D4_lane1" />
+    <node xmi:id="D4_T4" xmi:type="uml:OpaqueAction" name="T4   Подсчитать показы игр" inPartition="D4_lane1" />
+    <node xmi:id="D4_result" xmi:type="uml:MergeNode" name="result" inPartition="D4_lane0" />
+    <node xmi:id="D4_V1" xmi:type="uml:OpaqueAction" name="V1   Просмотреть отчёт" inPartition="D4_lane0" />
+    <node xmi:id="D4_done" xmi:type="uml:ActivityFinalNode" name="done" inPartition="D4_lane0" />
+    <edge xmi:id="D4_f0" xmi:type="uml:ControlFlow" source="D4_start" target="D4_a" />
+    <edge xmi:id="D4_f1" xmi:type="uml:ControlFlow" source="D4_a" target="D4_C1">
+      <guard xmi:id="D4_f1g" xmi:type="uml:OpaqueExpression" name="каталог">
+        <body>каталог</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D4_f2" xmi:type="uml:ControlFlow" source="D4_a" target="D4_T1">
+      <guard xmi:id="D4_f2g" xmi:type="uml:OpaqueExpression" name="отчёт">
+        <body>отчёт</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D4_f3" xmi:type="uml:ControlFlow" source="D4_C1" target="D4_C2" />
+    <edge xmi:id="D4_f4" xmi:type="uml:ControlFlow" source="D4_C2" target="D4_b" />
+    <edge xmi:id="D4_f5" xmi:type="uml:ControlFlow" source="D4_b" target="D4_C4">
+      <guard xmi:id="D4_f5g" xmi:type="uml:OpaqueExpression" name="ошибка">
+        <body>ошибка</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D4_f6" xmi:type="uml:ControlFlow" source="D4_b" target="D4_C3">
+      <guard xmi:id="D4_f6g" xmi:type="uml:OpaqueExpression" name="верно">
+        <body>верно</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D4_f7" xmi:type="uml:ControlFlow" source="D4_C4" target="D4_bad" />
+    <edge xmi:id="D4_f8" xmi:type="uml:ControlFlow" source="D4_C3" target="D4_saved" />
+    <edge xmi:id="D4_f9" xmi:type="uml:ControlFlow" source="D4_T1" target="D4_t" />
+    <edge xmi:id="D4_f10" xmi:type="uml:ControlFlow" source="D4_t" target="D4_T2">
+      <guard xmi:id="D4_f10g" xmi:type="uml:OpaqueExpression" name="аудитория">
+        <body>аудитория</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D4_f11" xmi:type="uml:ControlFlow" source="D4_t" target="D4_T3">
+      <guard xmi:id="D4_f11g" xmi:type="uml:OpaqueExpression" name="оценки">
+        <body>оценки</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D4_f12" xmi:type="uml:ControlFlow" source="D4_t" target="D4_T4">
+      <guard xmi:id="D4_f12g" xmi:type="uml:OpaqueExpression" name="показы">
+        <body>показы</body>
+      </guard>
+    </edge>
+    <edge xmi:id="D4_f13" xmi:type="uml:ControlFlow" source="D4_T2" target="D4_result" />
+    <edge xmi:id="D4_f14" xmi:type="uml:ControlFlow" source="D4_T3" target="D4_result" />
+    <edge xmi:id="D4_f15" xmi:type="uml:ControlFlow" source="D4_T4" target="D4_result" />
+    <edge xmi:id="D4_f16" xmi:type="uml:ControlFlow" source="D4_result" target="D4_V1" />
+    <edge xmi:id="D4_f17" xmi:type="uml:ControlFlow" source="D4_V1" target="D4_done" />
+  </packagedElement>
+</uml:Model>
