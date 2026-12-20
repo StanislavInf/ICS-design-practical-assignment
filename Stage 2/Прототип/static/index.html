@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Маяк · Игровой сервис</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="art.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header><div class="wrap nav">
+    <a class="brand" href="/" aria-label="Маяк, на главную">
+      <svg width="30" height="34" viewBox="0 0 32 36" fill="currentColor" aria-hidden="true"><path d="M16 0l6 6H10zM11 8h10v6H11zm0 8h10l3 16H8zM0 6l8 3v4l-8 3zm32 0l-8 3v4l8 3z"/><path d="M14 11h4m-7 14 10-4" stroke="#142339" stroke-width="3"/></svg>
+      Маяк
+    </a>
+    <nav id="navigation" aria-label="Основные разделы"></nav>
+    <div id="profile"></div>
+    <button id="switch" hidden>Администратор</button>
+  </div></header>
+  <main id="content" class="wrap" aria-live="polite"><p>Загрузка каталога…</p></main>
+  <dialog id="modal" aria-labelledby="dialog-title"></dialog>
+  <div id="notice" role="status" hidden></div>
+</body>
+</html>

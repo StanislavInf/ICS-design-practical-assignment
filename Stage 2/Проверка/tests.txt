@@ -1,0 +1,42 @@
+Вариант 20. Изолированные тестовые сценарии.
+Дата прогона в UTC — 2026-12-20T09:09:55.538828+00:00
+Python 3.10.11
+python3 -B -m unittest discover -v
+
+test_AC01_gate_and_review (test_stage2.Scenario) ... ok
+test_AC01_no_invalid_publication (test_stage2.Scenario) ... ok
+test_AC02_change_one_edition (test_stage2.Scenario) ... ok
+test_AC03_stars_with_and_without_review (test_stage2.Scenario) ... ok
+test_AC04_invalid_stars (test_stage2.Scenario) ... ok
+test_AC05_ties_and_overwrite (test_stage2.Scenario) ... ok
+test_AC06_current_filters (test_stage2.Scenario) ... ok
+test_AC07_cross_platform_hidden (test_stage2.Scenario) ... ok
+test_AC07_history_error (test_stage2.Scenario) ... ok
+test_AC08_length_uniqueness (test_stage2.Scenario) ... ok
+test_AC09_ranking_and_tie (test_stage2.Scenario) ... ok
+test_AC10_popularity_distinct_players (test_stage2.Scenario) ... ok
+test_AC11_invalid_score (test_stage2.Scenario) ... ok
+test_AC11_timeout_failure_sparse_and_suspension (test_stage2.Scenario) ... ok
+test_AC12_reasons_and_privacy (test_stage2.Scenario) ... ok
+test_AC13_dedup_and_ownership (test_stage2.Scenario) ... ok
+test_AC14_click_and_card (test_stage2.Scenario) ... ok
+test_AC15_period_latest_inside_bounds (test_stage2.Scenario) ... ok
+test_N03_restart_100 (test_stage2.Scenario) ... ok
+test_N04_forbidden_operations (test_stage2.Scenario) ... ok
+test_gate_atomic_rollback (test_stage2.Scenario) ... ok
+test_k1_k3_sessions_and_empty (test_stage2.Scenario) ... ok
+test_version_gate (test_stage2.Scenario) ... ok
+test_agent_timeout (test_stage2.Tools) ... ok
+test_guard_injection_stop (test_stage2.Tools) ... ok
+test_mcp_lifecycle_and_scope (test_stage2.Tools) ... ok
+test_overconfident_agent (test_stage2.Tools) ... ok
+test_process_restrictions (test_stage2.Tools) ... ok
+test_rejected_actions (test_stage2.Tools) ... ok
+test_strict_mcp_manifest (test_stage2.Tools) ... ok
+test_uncertain_input (test_stage2.Tools) ... ok
+test_wrong_response (test_stage2.Tools) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 2.491s
+
+OK

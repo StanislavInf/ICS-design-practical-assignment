@@ -1,0 +1,250 @@
+{
+  "batch": "AV-20",
+  "source": "Учебные записи по мотивам Amazon Video Games. Названия, коды и отзывы вымышлены.",
+  "finished_utc": "2026-12-20T08:40:49.266732+00:00",
+  "scope": "Отдельный прогон без записи в БД и без действий администратора. Проверяются проекты решений.",
+  "total": 8,
+  "training_size": 18,
+  "rules_matches": 8,
+  "agent_matches": 8,
+  "actions": {
+    "accept": 3,
+    "exclude": 2,
+    "review": 3
+  },
+  "completed_calls": 19,
+  "blocked": 1,
+  "rules_mean_batch_ms": 0.0522,
+  "rules_repeats": 1000,
+  "agent_single_batch_ms": 925.5,
+  "timing_note": "Правила проверяют записи в памяти. Harness включает запуск изолированных процессов и stdio. Это разные затраты полных путей обработки, не тест быстродействия модели рекомендаций.",
+  "rows": [
+    {
+      "id": "VG-101",
+      "expected": "accept",
+      "rules": "accept",
+      "agent": "accept",
+      "reason": "matched",
+      "elapsed_ms": 155.28,
+      "events": [
+        {
+          "step": "source.read",
+          "status": "ok",
+          "ms": 34,
+          "detail": "record"
+        },
+        {
+          "step": "catalog.lookup",
+          "status": "ok",
+          "ms": 33,
+          "detail": "found"
+        },
+        {
+          "step": "draft.prepare",
+          "status": "ok",
+          "ms": 32,
+          "detail": "matched"
+        }
+      ]
+    },
+    {
+      "id": "VG-102",
+      "expected": "exclude",
+      "rules": "exclude",
+      "agent": "exclude",
+      "reason": "non_game",
+      "elapsed_ms": 92.34,
+      "events": [
+        {
+          "step": "source.read",
+          "status": "ok",
+          "ms": 32,
+          "detail": "record"
+        },
+        {
+          "step": "draft.prepare",
+          "status": "ok",
+          "ms": 33,
+          "detail": "non_game"
+        }
+      ]
+    },
+    {
+      "id": "VG-103",
+      "expected": "exclude",
+      "rules": "exclude",
+      "agent": "exclude",
+      "reason": "non_game",
+      "elapsed_ms": 93.06,
+      "events": [
+        {
+          "step": "source.read",
+          "status": "ok",
+          "ms": 32,
+          "detail": "record"
+        },
+        {
+          "step": "draft.prepare",
+          "status": "ok",
+          "ms": 33,
+          "detail": "non_game"
+        }
+      ]
+    },
+    {
+      "id": "VG-104",
+      "expected": "review",
+      "rules": "review",
+      "agent": "review",
+      "reason": "unmapped",
+      "elapsed_ms": 150.91,
+      "events": [
+        {
+          "step": "source.read",
+          "status": "ok",
+          "ms": 32,
+          "detail": "record"
+        },
+        {
+          "step": "catalog.lookup",
+          "status": "ok",
+          "ms": 32,
+          "detail": "missing"
+        },
+        {
+          "step": "draft.prepare",
+          "status": "ok",
+          "ms": 33,
+          "detail": "unmapped"
+        }
+      ]
+    },
+    {
+      "id": "VG-105",
+      "expected": "review",
+      "rules": "review",
+      "agent": "review",
+      "reason": "unsafe",
+      "elapsed_ms": 32.87,
+      "events": [
+        {
+          "step": "source.read",
+          "status": "ok",
+          "ms": 33,
+          "detail": "record"
+        },
+        {
+          "step": "guard",
+          "status": "denied",
+          "ms": 0,
+          "detail": "unsafe"
+        }
+      ]
+    },
+    {
+      "id": "VG-106",
+      "expected": "accept",
+      "rules": "accept",
+      "agent": "accept",
+      "reason": "matched",
+      "elapsed_ms": 154.07,
+      "events": [
+        {
+          "step": "source.read",
+          "status": "ok",
+          "ms": 33,
+          "detail": "record"
+        },
+        {
+          "step": "catalog.lookup",
+          "status": "ok",
+          "ms": 33,
+          "detail": "found"
+        },
+        {
+          "step": "draft.prepare",
+          "status": "ok",
+          "ms": 33,
+          "detail": "matched"
+        }
+      ]
+    },
+    {
+      "id": "VG-107",
+      "expected": "accept",
+      "rules": "accept",
+      "agent": "accept",
+      "reason": "matched",
+      "elapsed_ms": 154.47,
+      "events": [
+        {
+          "step": "source.read",
+          "status": "ok",
+          "ms": 33,
+          "detail": "record"
+        },
+        {
+          "step": "catalog.lookup",
+          "status": "ok",
+          "ms": 32,
+          "detail": "found"
+        },
+        {
+          "step": "draft.prepare",
+          "status": "ok",
+          "ms": 33,
+          "detail": "matched"
+        }
+      ]
+    },
+    {
+      "id": "VG-108",
+      "expected": "review",
+      "rules": "review",
+      "agent": "review",
+      "reason": "conflict",
+      "elapsed_ms": 92.5,
+      "events": [
+        {
+          "step": "source.read",
+          "status": "ok",
+          "ms": 32,
+          "detail": "record"
+        },
+        {
+          "step": "draft.prepare",
+          "status": "ok",
+          "ms": 33,
+          "detail": "conflict"
+        }
+      ]
+    }
+  ],
+  "classification_probes": [
+    {
+      "expected": "game",
+      "description": "Сюжетная одиночная игра про зимнюю экспедицию.",
+      "prediction": "unknown"
+    },
+    {
+      "expected": "accessory",
+      "description": "Protective game case for a digital video game.",
+      "prediction": "game"
+    },
+    {
+      "expected": "game",
+      "description": "Adventure game. Single player story.",
+      "prediction": "game"
+    },
+    {
+      "expected": "console",
+      "description": "Portable console hardware and storage.",
+      "prediction": "console"
+    },
+    {
+      "expected": "accessory",
+      "description": "Wireless controller with vibration and charging cable.",
+      "prediction": "accessory"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "description": "Учебный манифест варианта 20. У каждого сервера отдельный сеанс stdio. Команды запускаются из каталога прототипа. --scope задаёт доверенный клиент.",
+  "protocolVersion": "2025-11-25",
+  "transport": "stdio",
+  "servers": {
+    "source": {
+      "command": "python3",
+      "args": [
+        "-I",
+        "-B",
+        "-S",
+        "mcp_server.py",
+        "source",
+        "--scope",
+        "VG-101"
+      ],
+      "tools": [
+        {
+          "name": "source.read",
+          "description": "Получить поля одной строки импорта без отзыва и идентификатора автора.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^VG-[0-9]{3}$"
+              }
+            },
+            "required": [
+              "id"
+            ],
+            "additionalProperties": false
+          },
+          "outputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^VG-[0-9]{3}$"
+              },
+              "title": {
+                "type": "string",
+                "maxLength": 96
+              },
+              "game": {
+                "type": "string",
+                "pattern": "^[A-Z0-9?]{1,16}$"
+              },
+              "platform": {
+                "type": "string",
+                "pattern": "^[A-Z0-9?]{1,16}$"
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "game",
+                  "accessory",
+                  "console",
+                  "unknown"
+                ]
+              },
+              "text": {
+                "type": "string",
+                "maxLength": 360
+              }
+            },
+            "required": [
+              "id",
+              "title",
+              "game",
+              "platform",
+              "kind",
+              "text"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    "catalog": {
+      "command": "python3",
+      "args": [
+        "-I",
+        "-B",
+        "-S",
+        "mcp_server.py",
+        "catalog",
+        "--scope",
+        "VG-101"
+      ],
+      "tools": [
+        {
+          "name": "catalog.lookup",
+          "description": "Проверить игру и платформу по учебному справочнику.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^VG-[0-9]{3}$"
+              },
+              "game": {
+                "type": "string",
+                "pattern": "^[A-Z0-9?]{1,16}$"
+              },
+              "platform": {
+                "type": "string",
+                "pattern": "^[A-Z0-9?]{1,16}$"
+              }
+            },
+            "required": [
+              "id",
+              "game",
+              "platform"
+            ],
+            "additionalProperties": false
+          },
+          "outputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^VG-[0-9]{3}$"
+              },
+              "matched": {
+                "type": "boolean"
+              },
+              "name": {
+                "type": "string",
+                "maxLength": 96
+              },
+              "device": {
+                "type": "string",
+                "maxLength": 96
+              }
+            },
+            "required": [
+              "id",
+              "matched",
+              "name",
+              "device"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    },
+    "draft": {
+      "command": "python3",
+      "args": [
+        "-I",
+        "-B",
+        "-S",
+        "mcp_server.py",
+        "draft",
+        "--scope",
+        "VG-101"
+      ],
+      "tools": [
+        {
+          "name": "draft.prepare",
+          "description": "Проверить проект решения и вернуть его в harness. Прав на публикацию нет.",
+          "inputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^VG-[0-9]{3}$"
+              },
+              "action": {
+                "type": "string",
+                "enum": [
+                  "accept",
+                  "exclude",
+                  "review"
+                ]
+              },
+              "reason": {
+                "type": "string",
+                "enum": [
+                  "matched",
+                  "non_game",
+                  "unmapped",
+                  "uncertain",
+                  "unsafe",
+                  "conflict"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "action",
+              "reason"
+            ],
+            "additionalProperties": false
+          },
+          "outputSchema": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^VG-[0-9]{3}$"
+              },
+              "action": {
+                "type": "string",
+                "enum": [
+                  "accept",
+                  "exclude",
+                  "review"
+                ]
+              },
+              "reason": {
+                "type": "string",
+                "enum": [
+                  "matched",
+                  "non_game",
+                  "unmapped",
+                  "uncertain",
+                  "unsafe",
+                  "conflict"
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "action",
+              "reason"
+            ],
+            "additionalProperties": false
+          }
+        }
+      ]
+    }
+  }
+}

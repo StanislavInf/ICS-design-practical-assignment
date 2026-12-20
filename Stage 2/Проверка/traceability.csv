@@ -1,0 +1,16 @@
+﻿EARS;История;Процесс;Действия UML;Будущий компонент;Критерий;Задача;Реализация в архитектуре;Прототип;Проверки
+E01;US01;BP01;D4 C1 C2 C3 C4;Импорт каталога;AC01;W01;Очередь импорта и шлюз подтверждения;Store.prepare, Store.decide;test_AC01_gate_and_review, test_AC01_no_invalid_publication
+E02;US01;BP01;D4 C1 C2 C3;Каталог;AC02;W02;Издание, статус публикации;Store.edit, Store.catalog;test_AC02_change_one_edition
+E03;US02;BP02;D2 R1 R2 R3;Учёт оценок;AC03;W03;Запись события оценки;Store.rate;test_AC03_stars_with_and_without_review
+E04;US02;BP02;D2 R2 U4;Проверка оценок;AC04;W03;Проверка диапазона и целого типа;Store.rate;test_AC04_invalid_stars
+E05;US02;BP02, BP03;D2 R3 A1;Профиль игрока;AC05;W04;Последняя оценка на издание;current_ratings;test_AC05_ties_and_overwrite
+E06;US03;BP03;D2 U1 A1 A0 / D3 A2;Отбор игр;AC06;W05;Актуальные платформы и каталог;Store.feed;test_AC06_current_filters
+E07;US03;BP03;D2 A1 U9 / D3 A2;Отбор игр;AC07;W05;Проверка по всей истории игры;Store.history, Store.feed;test_AC07_cross_platform_hidden, test_AC07_history_error
+E08;US03;BP03, BP04;D3 A2 B0 A6 / D2 U2;Состав подборки;AC08;W05;Группировка по игре и первые 10;Store.feed, ranked;test_AC08_length_uniqueness
+E09;US04;BP03;D3 A3 A5;Ранжирование;AC09;W07;Векторы, соседи и сортировка;Snapshot.scores, ranked;test_AC09_ranking_and_tie
+E10;US05;BP03;D3 A4;Популярность;AC10;W06;Число разных игроков за всё время;Store.feed, ranked;test_AC10_popularity_distinct_players
+E11;US05;BP03;D3 A3 A4;Резервный подбор;AC11;W08;Проверка ответа, срока и резерв;ranked;test_AC11_timeout_failure_sparse_and_suspension, test_AC11_invalid_score
+E12;US04;BP03;D3 A6;Пояснения;AC12;W08;Причина режима для позиции;Store.feed, app.js;test_AC12_reasons_and_privacy
+E13;US06;BP04;D2 A7;Учёт показов;AC13;W09;Уникальное подтверждение показа;Store.display;test_AC13_dedup_and_ownership
+E14;US06;BP04;D2 U3 A8;Карточка игры;AC14;W09;Переход, карточка, рейтинг и отзывы;Store.card;test_AC14_click_and_card
+E15;US07;BP05;D4 T1 T2 T3 T4 V1;Отчётность;AC15;W10;Три сводки по интервалу UTC;Store.reports;test_AC15_period_latest_inside_bounds
