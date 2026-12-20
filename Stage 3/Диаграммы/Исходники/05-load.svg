@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" font-family="Arial, sans-serif">
+<title>Обработка потока запросов</title>
+<desc>Ожидание в очереди входит в секунду по N01. Все результаты относятся к локальному ядру прототипа.</desc>
+<rect id="element-0" x="0" y="0" width="1000" height="330" fill="#FFFFFF"/>
+<polyline id="element-1" points="500.000,86.000 500.000,119.000 166.000,119.000 166.000,155.000" stroke="#4C6475" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<rect id="element-2" x="7" y="156" width="319" height="163" fill="#DAF2EA"/>
+<text id="element-3" x="166" y="192" font-size="22" fill="#0B6964" font-weight="700" text-anchor="middle">До 1 с включительно</text>
+<text id="element-4" x="166" y="239" font-size="37" fill="#0B6964" font-weight="700" text-anchor="middle">3</text>
+<text id="element-5" x="166" y="271" font-size="21" fill="#0B6964" font-weight="700" text-anchor="middle">0,02%</text>
+<text id="element-6" x="166" y="301" font-size="18" fill="#0B6964" font-weight="400" text-anchor="middle">Успех по N01</text>
+<polyline id="element-7" points="500.000,86.000 500.000,119.000 499.000,119.000 499.000,155.000" stroke="#4C6475" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<rect id="element-8" x="340" y="156" width="319" height="163" fill="#FDECD9"/>
+<text id="element-9" x="499" y="192" font-size="22" fill="#A85319" font-weight="700" text-anchor="middle">Поздний ответ</text>
+<text id="element-10" x="499" y="239" font-size="37" fill="#A85319" font-weight="700" text-anchor="middle">2 990</text>
+<text id="element-11" x="499" y="271" font-size="21" fill="#A85319" font-weight="700" text-anchor="middle">16,61%</text>
+<text id="element-12" x="499" y="301" font-size="18" fill="#A85319" font-weight="400" text-anchor="middle">Истёк срок ответа</text>
+<polyline id="element-13" points="500.000,86.000 500.000,119.000 832.000,119.000 832.000,155.000" stroke="#4C6475" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<rect id="element-14" x="673" y="156" width="319" height="163" fill="#F8DFDC"/>
+<text id="element-15" x="832" y="192" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">Отмена в очереди</text>
+<text id="element-16" x="832" y="239" font-size="37" fill="#9D392C" font-weight="700" text-anchor="middle">15 007</text>
+<text id="element-17" x="832" y="271" font-size="21" fill="#9D392C" font-weight="700" text-anchor="middle">83,37%</text>
+<text id="element-18" x="832" y="301" font-size="18" fill="#9D392C" font-weight="400" text-anchor="middle">Вызов не начинался</text>
+<rect id="element-19" x="195" y="0" width="610" height="88" fill="#15314B"/>
+<text id="element-20" x="500" y="35" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">18 000 запросов по расписанию</text>
+<text id="element-21" x="500" y="67" font-size="21" fill="#FFFFFF" font-weight="400" text-anchor="middle">20 раз в секунду в течение 15 минут</text>
+</svg>

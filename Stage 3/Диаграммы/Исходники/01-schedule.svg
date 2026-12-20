@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="432" viewBox="0 0 1000 432" font-family="Arial, sans-serif">
+<title>Сроки подготовки пилота</title>
+<desc>Один столбец соответствует одной неделе. Внутри этапа специалисты работают параллельно.</desc>
+<rect id="element-0" x="0" y="0" width="1000" height="432" fill="#FFFFFF"/>
+<rect id="element-1" x="0" y="0" width="1000" height="47" fill="#15314B"/>
+<text id="element-2" x="12" y="31" font-size="21" fill="#FFFFFF" font-weight="700" text-anchor="start">Пакет работ</text>
+<text id="element-3" x="325" y="31" font-size="21" fill="#FFFFFF" font-weight="700" text-anchor="middle">Месяц 1</text>
+<text id="element-4" x="517" y="31" font-size="21" fill="#FFFFFF" font-weight="700" text-anchor="middle">Месяц 2</text>
+<text id="element-5" x="709" y="31" font-size="21" fill="#FFFFFF" font-weight="700" text-anchor="middle">Месяц 3</text>
+<text id="element-6" x="901" y="31" font-size="21" fill="#FFFFFF" font-weight="700" text-anchor="middle">Месяц 4</text>
+<text id="element-7" x="253.0" y="74" font-size="18" fill="#4C6475" font-weight="400" text-anchor="middle">1</text>
+<text id="element-8" x="301.0" y="74" font-size="18" fill="#4C6475" font-weight="400" text-anchor="middle">2</text>
+<text id="element-9" x="349.0" y="74" font-size="18" fill="#4C6475" font-weight="400" text-anchor="middle">3</text>
+<text id="element-10" x="397.0" y="74" font-size="18" fill="#4C6475" font-weight="400" text-anchor="middle">4</text>
+<text id="element-11" x="445.0" y="74" font-size="18" fill="#4C6475" font-weight="400" text-anchor="middle">5</text>
+<text id="element-12" x="493.0" y="74" font-size="18" fill="#4C6475" font-weight="400" text-anchor="middle">6</text>
+<text id="element-13" x="541.0" y="74" font-size="18" fill="#4C6475" font-weight="400" text-anchor="middle">7</text>
+<text id="element-14" x="589.0" y="74" font-size="18" fill="#4C6475" font-weight="400" text-anchor="middle">8</text>
+<text id="element-15" x="637.0" y="74" font-size="18" fill="#4C6475" font-weight="400" text-anchor="middle">9</text>
+<text id="element-16" x="685.0" y="74" font-size="18" fill="#4C6475" font-weight="400" text-anchor="middle">10</text>
+<text id="element-17" x="733.0" y="74" font-size="18" fill="#4C6475" font-weight="400" text-anchor="middle">11</text>
+<text id="element-18" x="781.0" y="74" font-size="18" fill="#4C6475" font-weight="400" text-anchor="middle">12</text>
+<text id="element-19" x="829.0" y="74" font-size="18" fill="#4C6475" font-weight="400" text-anchor="middle">13</text>
+<text id="element-20" x="877.0" y="74" font-size="18" fill="#4C6475" font-weight="400" text-anchor="middle">14</text>
+<text id="element-21" x="925.0" y="74" font-size="18" fill="#4C6475" font-weight="400" text-anchor="middle">15</text>
+<text id="element-22" x="973.0" y="74" font-size="18" fill="#4C6475" font-weight="400" text-anchor="middle">16</text>
+<rect id="element-23" x="0" y="85" width="1000" height="56" fill="#F4F7FA"/>
+<text id="element-24" x="12" y="120" font-size="21" fill="#15314B" font-weight="700" text-anchor="start">Спецификация</text>
+<rect id="element-25" x="0" y="142" width="1000" height="56" fill="#FFFFFF"/>
+<text id="element-26" x="12" y="177" font-size="21" fill="#15314B" font-weight="700" text-anchor="start">Данные и импорт</text>
+<rect id="element-27" x="0" y="199" width="1000" height="56" fill="#F4F7FA"/>
+<text id="element-28" x="12" y="234" font-size="21" fill="#15314B" font-weight="700" text-anchor="start">Ядро, модель, UI</text>
+<rect id="element-29" x="0" y="256" width="1000" height="56" fill="#FFFFFF"/>
+<text id="element-30" x="12" y="291" font-size="21" fill="#15314B" font-weight="700" text-anchor="start">Испытания</text>
+<rect id="element-31" x="0" y="313" width="1000" height="56" fill="#F4F7FA"/>
+<text id="element-32" x="12" y="348" font-size="21" fill="#15314B" font-weight="700" text-anchor="start">Подготовка</text>
+<polyline id="element-33" points="229.000,48.000 229.000,370.000" stroke="#CFDCE4" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polyline id="element-34" points="277.000,48.000 277.000,370.000" stroke="#CFDCE4" stroke-width="0.9" fill="none" stroke-linejoin="round"/>
+<polyline id="element-35" points="325.000,48.000 325.000,370.000" stroke="#CFDCE4" stroke-width="0.9" fill="none" stroke-linejoin="round"/>
+<polyline id="element-36" points="373.000,48.000 373.000,370.000" stroke="#CFDCE4" stroke-width="0.9" fill="none" stroke-linejoin="round"/>
+<polyline id="element-37" points="421.000,48.000 421.000,370.000" stroke="#CFDCE4" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polyline id="element-38" points="469.000,48.000 469.000,370.000" stroke="#CFDCE4" stroke-width="0.9" fill="none" stroke-linejoin="round"/>
+<polyline id="element-39" points="517.000,48.000 517.000,370.000" stroke="#CFDCE4" stroke-width="0.9" fill="none" stroke-linejoin="round"/>
+<polyline id="element-40" points="565.000,48.000 565.000,370.000" stroke="#CFDCE4" stroke-width="0.9" fill="none" stroke-linejoin="round"/>
+<polyline id="element-41" points="613.000,48.000 613.000,370.000" stroke="#CFDCE4" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polyline id="element-42" points="661.000,48.000 661.000,370.000" stroke="#CFDCE4" stroke-width="0.9" fill="none" stroke-linejoin="round"/>
+<polyline id="element-43" points="709.000,48.000 709.000,370.000" stroke="#CFDCE4" stroke-width="0.9" fill="none" stroke-linejoin="round"/>
+<polyline id="element-44" points="757.000,48.000 757.000,370.000" stroke="#CFDCE4" stroke-width="0.9" fill="none" stroke-linejoin="round"/>
+<polyline id="element-45" points="805.000,48.000 805.000,370.000" stroke="#CFDCE4" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<polyline id="element-46" points="853.000,48.000 853.000,370.000" stroke="#CFDCE4" stroke-width="0.9" fill="none" stroke-linejoin="round"/>
+<polyline id="element-47" points="901.000,48.000 901.000,370.000" stroke="#CFDCE4" stroke-width="0.9" fill="none" stroke-linejoin="round"/>
+<polyline id="element-48" points="949.000,48.000 949.000,370.000" stroke="#CFDCE4" stroke-width="0.9" fill="none" stroke-linejoin="round"/>
+<polyline id="element-49" points="997.000,48.000 997.000,370.000" stroke="#CFDCE4" stroke-width="2.2" fill="none" stroke-linejoin="round"/>
+<rect id="element-50" x="231" y="89" width="92" height="22" fill="#315E88"/>
+<text id="element-51" x="277.0" y="106" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="middle">1–2</text>
+<rect id="element-52" x="327" y="146" width="140" height="22" fill="#315E88"/>
+<text id="element-53" x="397.0" y="163" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="middle">3–5</text>
+<rect id="element-54" x="471" y="203" width="236" height="22" fill="#315E88"/>
+<text id="element-55" x="589.0" y="220" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="middle">6–10</text>
+<rect id="element-56" x="711" y="260" width="188" height="22" fill="#315E88"/>
+<text id="element-57" x="805.0" y="277" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="middle">11–14</text>
+<rect id="element-58" x="903" y="317" width="92" height="22" fill="#315E88"/>
+<text id="element-59" x="949.0" y="334" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="middle">15–16</text>
+<rect id="element-60" x="231" y="114" width="92" height="22" fill="#0B6964"/>
+<text id="element-61" x="277.0" y="131" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="middle">1–2</text>
+<rect id="element-62" x="327" y="171" width="92" height="22" fill="#0B6964"/>
+<text id="element-63" x="373.0" y="188" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="middle">3–4</text>
+<rect id="element-64" x="423" y="228" width="188" height="22" fill="#0B6964"/>
+<text id="element-65" x="517.0" y="245" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="middle">5–8</text>
+<rect id="element-66" x="615" y="285" width="92" height="22" fill="#0B6964"/>
+<text id="element-67" x="661.0" y="302" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="middle">9–10</text>
+<rect id="element-68" x="711" y="342" width="92" height="22" fill="#0B6964"/>
+<text id="element-69" x="757.0" y="359" font-size="17" fill="#FFFFFF" font-weight="700" text-anchor="middle">11–12</text>
+<rect id="element-70" x="11" y="395" width="27" height="18" fill="#315E88"/>
+<text id="element-71" x="49" y="411" font-size="21" fill="#15314B" font-weight="700" text-anchor="start">С1   Правила, 16 недель</text>
+<rect id="element-72" x="535" y="395" width="27" height="18" fill="#0B6964"/>
+<text id="element-73" x="575" y="411" font-size="21" fill="#15314B" font-weight="700" text-anchor="start">С2   SDD и агент, 12 недель</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="388" viewBox="0 0 1000 388" font-family="Arial, sans-serif">
+<title>Контроль решений об импорте</title>
+<desc>В каждом варианте рассмотрены одни и те же 24 синтетические строки. Решения о публикации не принимались.</desc>
+<rect id="element-0" x="0" y="0" width="1000" height="388" fill="#FFFFFF"/>
+<rect id="element-1" x="9" y="14" width="24" height="17" fill="#315E88"/>
+<text id="element-2" x="43" y="30" font-size="21" fill="#15314B" font-weight="700" text-anchor="start">Классические правила</text>
+<rect id="element-3" x="425" y="14" width="24" height="17" fill="#0B6964"/>
+<text id="element-4" x="460" y="30" font-size="21" fill="#15314B" font-weight="700" text-anchor="start">Агент и обязательные проверки</text>
+<polyline id="element-5" points="320.000,58.000 320.000,330.000" stroke="#CFDCE4" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text id="element-6" x="320" y="359" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">0</text>
+<polyline id="element-7" points="424.000,58.000 424.000,330.000" stroke="#CFDCE4" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text id="element-8" x="424" y="359" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">4</text>
+<polyline id="element-9" points="528.000,58.000 528.000,330.000" stroke="#CFDCE4" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text id="element-10" x="528" y="359" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">8</text>
+<polyline id="element-11" points="632.000,58.000 632.000,330.000" stroke="#CFDCE4" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text id="element-12" x="632" y="359" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">12</text>
+<polyline id="element-13" points="736.000,58.000 736.000,330.000" stroke="#CFDCE4" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text id="element-14" x="736" y="359" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">16</text>
+<polyline id="element-15" points="840.000,58.000 840.000,330.000" stroke="#CFDCE4" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text id="element-16" x="840" y="359" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">20</text>
+<polyline id="element-17" points="944.000,58.000 944.000,330.000" stroke="#CFDCE4" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text id="element-18" x="944" y="359" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">24</text>
+<text id="element-19" x="6" y="107" font-size="22" fill="#15314B" font-weight="700" text-anchor="start">Верное действие</text>
+<rect id="element-20" x="320" y="69" width="468" height="25" fill="#315E88"/>
+<text id="element-21" x="799" y="89" font-size="21" fill="#315E88" font-weight="700" text-anchor="start">18</text>
+<rect id="element-22" x="320" y="101" width="416" height="25" fill="#0B6964"/>
+<text id="element-23" x="747" y="121" font-size="21" fill="#0B6964" font-weight="700" text-anchor="start">16</text>
+<text id="element-24" x="6" y="200" font-size="22" fill="#15314B" font-weight="700" text-anchor="start">Ручной разбор</text>
+<rect id="element-25" x="320" y="162" width="52" height="25" fill="#315E88"/>
+<text id="element-26" x="383" y="182" font-size="21" fill="#315E88" font-weight="700" text-anchor="start">2</text>
+<rect id="element-27" x="320" y="194" width="312" height="25" fill="#0B6964"/>
+<text id="element-28" x="643" y="214" font-size="21" fill="#0B6964" font-weight="700" text-anchor="start">12</text>
+<text id="element-29" x="6" y="293" font-size="22" fill="#15314B" font-weight="700" text-anchor="start">Ошибочный приём</text>
+<rect id="element-30" x="320" y="255" width="130" height="25" fill="#315E88"/>
+<text id="element-31" x="461" y="275" font-size="21" fill="#315E88" font-weight="700" text-anchor="start">5</text>
+<rect id="element-32" x="320" y="287" width="52" height="25" fill="#0B6964"/>
+<text id="element-33" x="383" y="307" font-size="21" fill="#0B6964" font-weight="700" text-anchor="start">2</text>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="425" viewBox="0 0 1000 425" font-family="Arial, sans-serif">
+<title>Устойчивость приведённого эффекта</title>
+<desc>Значения NPV даны в тыс. руб. Граница окупаемости проходит между положительными и отрицательными значениями.</desc>
+<rect id="element-0" x="0" y="0" width="1000" height="425" fill="#FFFFFF"/>
+<rect id="element-1" x="0" y="0" width="1000" height="58" fill="#15314B"/>
+<text id="element-2" x="10" y="36" font-size="20" fill="#FFFFFF" font-weight="700" text-anchor="start">Строк / мес.</text>
+<text id="element-3" x="565" y="36" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">Доля строк с дополнительным разбором</text>
+<text id="element-4" x="215" y="90" font-size="21" fill="#15314B" font-weight="700" text-anchor="middle">10%</text>
+<text id="element-5" x="119" y="135" font-size="21" fill="#15314B" font-weight="700" text-anchor="end">1 000</text>
+<rect id="element-6" x="145" y="103" width="140" height="50" fill="#F8DDD8"/>
+<text id="element-7" x="215" y="136" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−701</text>
+<text id="element-8" x="119" y="187" font-size="21" fill="#15314B" font-weight="700" text-anchor="end">1 200</text>
+<rect id="element-9" x="145" y="155" width="140" height="50" fill="#FCEFE1"/>
+<text id="element-10" x="215" y="188" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−285</text>
+<text id="element-11" x="119" y="239" font-size="21" fill="#15314B" font-weight="700" text-anchor="end">1 500</text>
+<rect id="element-12" x="145" y="207" width="140" height="50" fill="#E1F3EE"/>
+<text id="element-13" x="215" y="240" font-size="22" fill="#0B6964" font-weight="700" text-anchor="middle">+339</text>
+<text id="element-14" x="119" y="291" font-size="21" fill="#15314B" font-weight="700" text-anchor="end">1 600</text>
+<rect id="element-15" x="145" y="259" width="140" height="50" fill="#C9EAE3"/>
+<text id="element-16" x="215" y="292" font-size="22" fill="#0B6964" font-weight="700" text-anchor="middle">+547</text>
+<text id="element-17" x="119" y="343" font-size="21" fill="#15314B" font-weight="700" text-anchor="end">1 800</text>
+<rect id="element-18" x="145" y="311" width="140" height="50" fill="#C9EAE3"/>
+<text id="element-19" x="215" y="344" font-size="22" fill="#0B6964" font-weight="700" text-anchor="middle">+962</text>
+<text id="element-20" x="119" y="395" font-size="21" fill="#15314B" font-weight="700" text-anchor="end">2 100</text>
+<rect id="element-21" x="145" y="363" width="140" height="50" fill="#C9EAE3"/>
+<text id="element-22" x="215" y="396" font-size="22" fill="#0B6964" font-weight="700" text-anchor="middle">+1 586</text>
+<text id="element-23" x="357" y="90" font-size="21" fill="#15314B" font-weight="700" text-anchor="middle">20%</text>
+<rect id="element-24" x="287" y="103" width="140" height="50" fill="#F8DDD8"/>
+<text id="element-25" x="357" y="136" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−904</text>
+<rect id="element-26" x="287" y="155" width="140" height="50" fill="#F8DDD8"/>
+<text id="element-27" x="357" y="188" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−529</text>
+<rect id="element-28" x="287" y="207" width="140" height="50" fill="#E1F3EE"/>
+<text id="element-29" x="357" y="240" font-size="22" fill="#0B6964" font-weight="700" text-anchor="middle">+34</text>
+<rect id="element-30" x="287" y="259" width="140" height="50" fill="#E1F3EE"/>
+<text id="element-31" x="357" y="292" font-size="22" fill="#0B6964" font-weight="700" text-anchor="middle">+222</text>
+<rect id="element-32" x="287" y="311" width="140" height="50" fill="#C9EAE3"/>
+<text id="element-33" x="357" y="344" font-size="22" fill="#0B6964" font-weight="700" text-anchor="middle">+597</text>
+<rect id="element-34" x="287" y="363" width="140" height="50" fill="#C9EAE3"/>
+<text id="element-35" x="357" y="396" font-size="22" fill="#0B6964" font-weight="700" text-anchor="middle">+1 160</text>
+<text id="element-36" x="499" y="90" font-size="21" fill="#15314B" font-weight="700" text-anchor="middle">25%</text>
+<rect id="element-37" x="429" y="103" width="140" height="50" fill="#F8DDD8"/>
+<text id="element-38" x="499" y="136" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−1 005</text>
+<rect id="element-39" x="429" y="155" width="140" height="50" fill="#F8DDD8"/>
+<text id="element-40" x="499" y="188" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−650</text>
+<rect id="element-41" x="429" y="207" width="140" height="50" fill="#FCEFE1"/>
+<text id="element-42" x="499" y="240" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−118</text>
+<rect id="element-43" x="429" y="259" width="140" height="50" fill="#E1F3EE"/>
+<text id="element-44" x="499" y="292" font-size="22" fill="#0B6964" font-weight="700" text-anchor="middle">+60</text>
+<rect id="element-45" x="429" y="311" width="140" height="50" fill="#0B6964"/>
+<text id="element-46" x="499" y="344" font-size="22" fill="#FFFFFF" font-weight="700" text-anchor="middle">+415</text>
+<rect id="element-47" x="429" y="363" width="140" height="50" fill="#C9EAE3"/>
+<text id="element-48" x="499" y="396" font-size="22" fill="#0B6964" font-weight="700" text-anchor="middle">+947</text>
+<text id="element-49" x="641" y="90" font-size="21" fill="#15314B" font-weight="700" text-anchor="middle">35%</text>
+<rect id="element-50" x="571" y="103" width="140" height="50" fill="#F8DDD8"/>
+<text id="element-51" x="641" y="136" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−1 208</text>
+<rect id="element-52" x="571" y="155" width="140" height="50" fill="#F8DDD8"/>
+<text id="element-53" x="641" y="188" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−894</text>
+<rect id="element-54" x="571" y="207" width="140" height="50" fill="#FCEFE1"/>
+<text id="element-55" x="641" y="240" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−422</text>
+<rect id="element-56" x="571" y="259" width="140" height="50" fill="#FCEFE1"/>
+<text id="element-57" x="641" y="292" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−265</text>
+<rect id="element-58" x="571" y="311" width="140" height="50" fill="#E1F3EE"/>
+<text id="element-59" x="641" y="344" font-size="22" fill="#0B6964" font-weight="700" text-anchor="middle">+50</text>
+<rect id="element-60" x="571" y="363" width="140" height="50" fill="#C9EAE3"/>
+<text id="element-61" x="641" y="396" font-size="22" fill="#0B6964" font-weight="700" text-anchor="middle">+521</text>
+<text id="element-62" x="783" y="90" font-size="21" fill="#15314B" font-weight="700" text-anchor="middle">40%</text>
+<rect id="element-63" x="713" y="103" width="140" height="50" fill="#F8DDD8"/>
+<text id="element-64" x="783" y="136" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−1 309</text>
+<rect id="element-65" x="713" y="155" width="140" height="50" fill="#F8DDD8"/>
+<text id="element-66" x="783" y="188" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−1 015</text>
+<rect id="element-67" x="713" y="207" width="140" height="50" fill="#F8DDD8"/>
+<text id="element-68" x="783" y="240" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−574</text>
+<rect id="element-69" x="713" y="259" width="140" height="50" fill="#FCEFE1"/>
+<text id="element-70" x="783" y="292" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−427</text>
+<rect id="element-71" x="713" y="311" width="140" height="50" fill="#FCEFE1"/>
+<text id="element-72" x="783" y="344" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−133</text>
+<rect id="element-73" x="713" y="363" width="140" height="50" fill="#E1F3EE"/>
+<text id="element-74" x="783" y="396" font-size="22" fill="#0B6964" font-weight="700" text-anchor="middle">+308</text>
+<text id="element-75" x="925" y="90" font-size="21" fill="#15314B" font-weight="700" text-anchor="middle">50%</text>
+<rect id="element-76" x="855" y="103" width="140" height="50" fill="#F8DDD8"/>
+<text id="element-77" x="925" y="136" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−1 512</text>
+<rect id="element-78" x="855" y="155" width="140" height="50" fill="#F8DDD8"/>
+<text id="element-79" x="925" y="188" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−1 259</text>
+<rect id="element-80" x="855" y="207" width="140" height="50" fill="#F8DDD8"/>
+<text id="element-81" x="925" y="240" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−878</text>
+<rect id="element-82" x="855" y="259" width="140" height="50" fill="#F8DDD8"/>
+<text id="element-83" x="925" y="292" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−752</text>
+<rect id="element-84" x="855" y="311" width="140" height="50" fill="#FCEFE1"/>
+<text id="element-85" x="925" y="344" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−498</text>
+<rect id="element-86" x="855" y="363" width="140" height="50" fill="#FCEFE1"/>
+<text id="element-87" x="925" y="396" font-size="22" fill="#9D392C" font-weight="700" text-anchor="middle">−118</text>
+</svg>

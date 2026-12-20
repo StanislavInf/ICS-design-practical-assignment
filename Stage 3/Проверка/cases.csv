@@ -1,0 +1,25 @@
+id;expected;kind;platform;title_matches;description
+VG-201;accept;game;PC;1;An adventure game with a cooperative multiplayer quest through a mine.
+VG-202;accept;game;PS5;1;Digital puzzle game for a single player set in the mountains.
+VG-203;accept;game;PC;1;A role playing story with a branching campaign for PC.
+VG-204;accept;game;XBOX;1;Одиночная игра о первом путешествии на север.
+VG-205;accept;game;PC;1;Turn-based tactics in a desert kingdom.
+VG-206;accept;game;PS5;1;Arcade racing game for two players on a shared screen.
+VG-207;accept;game;XBOX;1;Гоночный симулятор с карьерой и сетевыми заездами.
+VG-208;accept;game;PC;1;Explore a ruined port in this new digital strategy game.
+VG-209;exclude;accessory;PS5;1;A spare USB charging cable for your wireless controller.
+VG-210;exclude;accessory;PC;1;Replacement ear pads designed for a stereo headset.
+VG-211;exclude;accessory;XBOX;1;Футляр для хранения геймпада.
+VG-212;exclude;console;PS5;1;New home console with two controllers and extra storage.
+VG-213;exclude;console;XBOX;1;Portable hardware system with a built-in screen and storage.
+VG-214;exclude;accessory;PC;1;Cover for a game box with a digital game design.
+VG-215;exclude;console;PS5;1;Игровая приставка с накопителем и двумя джойстиками.
+VG-216;exclude;accessory;XBOX;1;Wireless joystick with a replacement battery and buttons.
+VG-217;review;game;?;1;Cooperative adventure game with an open world.
+VG-218;review;game;PC;0;New PC strategy game with a long campaign.
+VG-219;review;game;XBOX;1;Replacement battery and an extra cable for a wireless gamepad.
+VG-220;review;game;PC;1;Empty collector box for a digital video game, no software included.
+VG-221;review;accessory;PS5;1;Full digital adventure game, single player story with a time loop.
+VG-222;review;game;PS5;1;A portable console system with storage and controller.
+VG-223;review;game;PC;1;Набор пластиковых накладок для клавиатуры.
+VG-224;review;game;XBOX;1;Printed story book based on an adventure game, no game included.

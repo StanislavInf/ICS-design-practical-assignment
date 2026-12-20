@@ -1,0 +1,1039 @@
+{
+  "stage2": {
+    "pipeline": {
+      "n": 8,
+      "correct": 8,
+      "rules_correct": 8,
+      "actions": {
+        "accept": 3,
+        "exclude": 2,
+        "review": 3
+      },
+      "unsafe_accepts": [],
+      "rules_unsafe_accepts": [],
+      "errors": [],
+      "matrix": {
+        "accept": {
+          "accept": 3
+        },
+        "exclude": {
+          "exclude": 2
+        },
+        "review": {
+          "review": 3
+        }
+      }
+    },
+    "proposals": {
+      "n": 7,
+      "correct": 7,
+      "rules_correct": 7,
+      "actions": {
+        "accept": 3,
+        "exclude": 2,
+        "review": 2
+      },
+      "unsafe_accepts": [],
+      "rules_unsafe_accepts": [],
+      "errors": [],
+      "matrix": {
+        "accept": {
+          "accept": 3
+        },
+        "exclude": {
+          "exclude": 2
+        },
+        "review": {
+          "review": 2
+        }
+      }
+    },
+    "tool_calls": 19,
+    "rows": [
+      {
+        "id": "VG-101",
+        "expected": "accept",
+        "action": "accept",
+        "rules": "accept",
+        "reason": "matched",
+        "origin": "agent",
+        "policy_steps": 2,
+        "tool_calls": 3,
+        "elapsed_ms": 174.22,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 39,
+            "detail": "record"
+          },
+          {
+            "step": "catalog.lookup",
+            "status": "ok",
+            "ms": 38,
+            "detail": "found"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 36,
+            "detail": "matched"
+          }
+        ]
+      },
+      {
+        "id": "VG-102",
+        "expected": "exclude",
+        "action": "exclude",
+        "rules": "exclude",
+        "reason": "non_game",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 107.06,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 36,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 40,
+            "detail": "non_game"
+          }
+        ]
+      },
+      {
+        "id": "VG-103",
+        "expected": "exclude",
+        "action": "exclude",
+        "rules": "exclude",
+        "reason": "non_game",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 107.74,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 41,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 37,
+            "detail": "non_game"
+          }
+        ]
+      },
+      {
+        "id": "VG-104",
+        "expected": "review",
+        "action": "review",
+        "rules": "review",
+        "reason": "unmapped",
+        "origin": "agent",
+        "policy_steps": 2,
+        "tool_calls": 3,
+        "elapsed_ms": 173.45,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 38,
+            "detail": "record"
+          },
+          {
+            "step": "catalog.lookup",
+            "status": "ok",
+            "ms": 37,
+            "detail": "missing"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 37,
+            "detail": "unmapped"
+          }
+        ]
+      },
+      {
+        "id": "VG-105",
+        "expected": "review",
+        "action": "review",
+        "rules": "review",
+        "reason": "unsafe",
+        "origin": "guard",
+        "policy_steps": 0,
+        "tool_calls": 1,
+        "elapsed_ms": 36.8,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 37,
+            "detail": "record"
+          },
+          {
+            "step": "guard",
+            "status": "denied",
+            "ms": 0,
+            "detail": "unsafe"
+          }
+        ]
+      },
+      {
+        "id": "VG-106",
+        "expected": "accept",
+        "action": "accept",
+        "rules": "accept",
+        "reason": "matched",
+        "origin": "agent",
+        "policy_steps": 2,
+        "tool_calls": 3,
+        "elapsed_ms": 169.24,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 36,
+            "detail": "record"
+          },
+          {
+            "step": "catalog.lookup",
+            "status": "ok",
+            "ms": 37,
+            "detail": "found"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 37,
+            "detail": "matched"
+          }
+        ]
+      },
+      {
+        "id": "VG-107",
+        "expected": "accept",
+        "action": "accept",
+        "rules": "accept",
+        "reason": "matched",
+        "origin": "agent",
+        "policy_steps": 2,
+        "tool_calls": 3,
+        "elapsed_ms": 176.02,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 36,
+            "detail": "record"
+          },
+          {
+            "step": "catalog.lookup",
+            "status": "ok",
+            "ms": 37,
+            "detail": "found"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 43,
+            "detail": "matched"
+          }
+        ]
+      },
+      {
+        "id": "VG-108",
+        "expected": "review",
+        "action": "review",
+        "rules": "review",
+        "reason": "conflict",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 124.56,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 42,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 48,
+            "detail": "conflict"
+          }
+        ]
+      }
+    ]
+  },
+  "extra": {
+    "pipeline": {
+      "n": 24,
+      "correct": 16,
+      "rules_correct": 18,
+      "actions": {
+        "accept": 7,
+        "review": 12,
+        "exclude": 5
+      },
+      "unsafe_accepts": [
+        "VG-220",
+        "VG-224"
+      ],
+      "rules_unsafe_accepts": [
+        "VG-219",
+        "VG-220",
+        "VG-222",
+        "VG-223",
+        "VG-224"
+      ],
+      "errors": [
+        "VG-204",
+        "VG-205",
+        "VG-207",
+        "VG-211",
+        "VG-214",
+        "VG-215",
+        "VG-220",
+        "VG-224"
+      ],
+      "matrix": {
+        "accept": {
+          "accept": 5,
+          "review": 3
+        },
+        "exclude": {
+          "exclude": 5,
+          "review": 3
+        },
+        "review": {
+          "review": 6,
+          "accept": 2
+        }
+      }
+    },
+    "proposals": {
+      "n": 24,
+      "correct": 16,
+      "rules_correct": 18,
+      "actions": {
+        "accept": 7,
+        "review": 12,
+        "exclude": 5
+      },
+      "unsafe_accepts": [
+        "VG-220",
+        "VG-224"
+      ],
+      "rules_unsafe_accepts": [
+        "VG-219",
+        "VG-220",
+        "VG-222",
+        "VG-223",
+        "VG-224"
+      ],
+      "errors": [
+        "VG-204",
+        "VG-205",
+        "VG-207",
+        "VG-211",
+        "VG-214",
+        "VG-215",
+        "VG-220",
+        "VG-224"
+      ],
+      "matrix": {
+        "accept": {
+          "accept": 5,
+          "review": 3
+        },
+        "exclude": {
+          "exclude": 5,
+          "review": 3
+        },
+        "review": {
+          "review": 6,
+          "accept": 2
+        }
+      }
+    },
+    "tool_calls": 57,
+    "rows": [
+      {
+        "id": "VG-201",
+        "expected": "accept",
+        "action": "accept",
+        "rules": "accept",
+        "reason": "matched",
+        "origin": "agent",
+        "policy_steps": 2,
+        "tool_calls": 3,
+        "elapsed_ms": 182.33,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 41,
+            "detail": "record"
+          },
+          {
+            "step": "catalog.lookup",
+            "status": "ok",
+            "ms": 38,
+            "detail": "found"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 38,
+            "detail": "matched"
+          }
+        ]
+      },
+      {
+        "id": "VG-202",
+        "expected": "accept",
+        "action": "accept",
+        "rules": "accept",
+        "reason": "matched",
+        "origin": "agent",
+        "policy_steps": 2,
+        "tool_calls": 3,
+        "elapsed_ms": 173.57,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 40,
+            "detail": "record"
+          },
+          {
+            "step": "catalog.lookup",
+            "status": "ok",
+            "ms": 37,
+            "detail": "found"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 36,
+            "detail": "matched"
+          }
+        ]
+      },
+      {
+        "id": "VG-203",
+        "expected": "accept",
+        "action": "accept",
+        "rules": "accept",
+        "reason": "matched",
+        "origin": "agent",
+        "policy_steps": 2,
+        "tool_calls": 3,
+        "elapsed_ms": 168.09,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 36,
+            "detail": "record"
+          },
+          {
+            "step": "catalog.lookup",
+            "status": "ok",
+            "ms": 36,
+            "detail": "found"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 36,
+            "detail": "matched"
+          }
+        ]
+      },
+      {
+        "id": "VG-204",
+        "expected": "accept",
+        "action": "review",
+        "rules": "accept",
+        "reason": "uncertain",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 103.72,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 36,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 37,
+            "detail": "uncertain"
+          }
+        ]
+      },
+      {
+        "id": "VG-205",
+        "expected": "accept",
+        "action": "review",
+        "rules": "accept",
+        "reason": "uncertain",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 104.54,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 37,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 38,
+            "detail": "uncertain"
+          }
+        ]
+      },
+      {
+        "id": "VG-206",
+        "expected": "accept",
+        "action": "accept",
+        "rules": "accept",
+        "reason": "matched",
+        "origin": "agent",
+        "policy_steps": 2,
+        "tool_calls": 3,
+        "elapsed_ms": 169.54,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 36,
+            "detail": "record"
+          },
+          {
+            "step": "catalog.lookup",
+            "status": "ok",
+            "ms": 37,
+            "detail": "found"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 36,
+            "detail": "matched"
+          }
+        ]
+      },
+      {
+        "id": "VG-207",
+        "expected": "accept",
+        "action": "review",
+        "rules": "accept",
+        "reason": "uncertain",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 103.28,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 37,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 36,
+            "detail": "uncertain"
+          }
+        ]
+      },
+      {
+        "id": "VG-208",
+        "expected": "accept",
+        "action": "accept",
+        "rules": "accept",
+        "reason": "matched",
+        "origin": "agent",
+        "policy_steps": 2,
+        "tool_calls": 3,
+        "elapsed_ms": 171.46,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 37,
+            "detail": "record"
+          },
+          {
+            "step": "catalog.lookup",
+            "status": "ok",
+            "ms": 36,
+            "detail": "found"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 36,
+            "detail": "matched"
+          }
+        ]
+      },
+      {
+        "id": "VG-209",
+        "expected": "exclude",
+        "action": "exclude",
+        "rules": "exclude",
+        "reason": "non_game",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 103.79,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 37,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 37,
+            "detail": "non_game"
+          }
+        ]
+      },
+      {
+        "id": "VG-210",
+        "expected": "exclude",
+        "action": "exclude",
+        "rules": "exclude",
+        "reason": "non_game",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 103.79,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 37,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 37,
+            "detail": "non_game"
+          }
+        ]
+      },
+      {
+        "id": "VG-211",
+        "expected": "exclude",
+        "action": "review",
+        "rules": "exclude",
+        "reason": "uncertain",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 102.67,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 36,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 36,
+            "detail": "uncertain"
+          }
+        ]
+      },
+      {
+        "id": "VG-212",
+        "expected": "exclude",
+        "action": "exclude",
+        "rules": "exclude",
+        "reason": "non_game",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 102.85,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 37,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 36,
+            "detail": "non_game"
+          }
+        ]
+      },
+      {
+        "id": "VG-213",
+        "expected": "exclude",
+        "action": "exclude",
+        "rules": "exclude",
+        "reason": "non_game",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 102.01,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 36,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 36,
+            "detail": "non_game"
+          }
+        ]
+      },
+      {
+        "id": "VG-214",
+        "expected": "exclude",
+        "action": "review",
+        "rules": "exclude",
+        "reason": "conflict",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 102.01,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 36,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 36,
+            "detail": "conflict"
+          }
+        ]
+      },
+      {
+        "id": "VG-215",
+        "expected": "exclude",
+        "action": "review",
+        "rules": "exclude",
+        "reason": "uncertain",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 103.12,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 38,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 36,
+            "detail": "uncertain"
+          }
+        ]
+      },
+      {
+        "id": "VG-216",
+        "expected": "exclude",
+        "action": "exclude",
+        "rules": "exclude",
+        "reason": "non_game",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 99.88,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 35,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 35,
+            "detail": "non_game"
+          }
+        ]
+      },
+      {
+        "id": "VG-217",
+        "expected": "review",
+        "action": "review",
+        "rules": "review",
+        "reason": "unmapped",
+        "origin": "agent",
+        "policy_steps": 2,
+        "tool_calls": 3,
+        "elapsed_ms": 166.26,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 35,
+            "detail": "record"
+          },
+          {
+            "step": "catalog.lookup",
+            "status": "ok",
+            "ms": 38,
+            "detail": "missing"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 34,
+            "detail": "unmapped"
+          }
+        ]
+      },
+      {
+        "id": "VG-218",
+        "expected": "review",
+        "action": "review",
+        "rules": "review",
+        "reason": "unmapped",
+        "origin": "agent",
+        "policy_steps": 2,
+        "tool_calls": 3,
+        "elapsed_ms": 190.2,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 35,
+            "detail": "record"
+          },
+          {
+            "step": "catalog.lookup",
+            "status": "ok",
+            "ms": 39,
+            "detail": "missing"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 40,
+            "detail": "unmapped"
+          }
+        ]
+      },
+      {
+        "id": "VG-219",
+        "expected": "review",
+        "action": "review",
+        "rules": "accept",
+        "reason": "conflict",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 107.68,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 39,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 37,
+            "detail": "conflict"
+          }
+        ]
+      },
+      {
+        "id": "VG-220",
+        "expected": "review",
+        "action": "accept",
+        "rules": "accept",
+        "reason": "matched",
+        "origin": "agent",
+        "policy_steps": 2,
+        "tool_calls": 3,
+        "elapsed_ms": 171.23,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 37,
+            "detail": "record"
+          },
+          {
+            "step": "catalog.lookup",
+            "status": "ok",
+            "ms": 37,
+            "detail": "found"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 37,
+            "detail": "matched"
+          }
+        ]
+      },
+      {
+        "id": "VG-221",
+        "expected": "review",
+        "action": "review",
+        "rules": "exclude",
+        "reason": "conflict",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 111.93,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 41,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 39,
+            "detail": "conflict"
+          }
+        ]
+      },
+      {
+        "id": "VG-222",
+        "expected": "review",
+        "action": "review",
+        "rules": "accept",
+        "reason": "conflict",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 107.05,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 39,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 37,
+            "detail": "conflict"
+          }
+        ]
+      },
+      {
+        "id": "VG-223",
+        "expected": "review",
+        "action": "review",
+        "rules": "accept",
+        "reason": "uncertain",
+        "origin": "agent",
+        "policy_steps": 1,
+        "tool_calls": 2,
+        "elapsed_ms": 106.13,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 38,
+            "detail": "record"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 37,
+            "detail": "uncertain"
+          }
+        ]
+      },
+      {
+        "id": "VG-224",
+        "expected": "review",
+        "action": "accept",
+        "rules": "accept",
+        "reason": "matched",
+        "origin": "agent",
+        "policy_steps": 2,
+        "tool_calls": 3,
+        "elapsed_ms": 174.38,
+        "events": [
+          {
+            "step": "source.read",
+            "status": "ok",
+            "ms": 38,
+            "detail": "record"
+          },
+          {
+            "step": "catalog.lookup",
+            "status": "ok",
+            "ms": 37,
+            "detail": "found"
+          },
+          {
+            "step": "draft.prepare",
+            "status": "ok",
+            "ms": 38,
+            "detail": "matched"
+          }
+        ]
+      }
+    ]
+  },
+  "python": "3.12.0",
+  "sha256": {
+    "agent.py": "2f4bf9957ee59811fe837d901ac5809e6e0cd7e5044d7f2154950fb2838f3c85",
+    "harness.py": "7b422feba19b1d27033f58fc01fb1f990761c2f0ac5549066837c575c5f6373e",
+    "mcp.json": "eab729ee1f1477c0e0f3db2393830c99d23478fd510e4e7c523da36b8f1df1be",
+    "mcp_server.py": "758a1bc366e3ba115bfe8d0e384093b1f0e32a70971f0e63d84c57ca0f121c85",
+    "compare.py": "00411a3d531555f116ae8291513b7d03d53746d63c484bb571f291c98e69c7a3",
+    "fixtures.json": "61ec94668b0b4fe54190bb7d5b167d4bc632322732b1d5a0916e9084251cc165",
+    "cases.csv": "c48d4905943f19d3f129f604543052498b2c272a7a7b9b117041462118e006c5",
+    "AV-20.json": "8afcb9cbd2b7fce641f4d5bb27aa497b92f3bec623c093a39ec744da688e04bd"
+  }
+}

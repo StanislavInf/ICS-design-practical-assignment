@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="495" viewBox="0 0 1000 495" font-family="Arial, sans-serif">
+<title>Окупаемость по месяцам</title>
+<desc>За ноль принят накопленный результат общего рейтинга. Показаны потоки без дисконтирования.</desc>
+<rect id="element-0" x="0" y="0" width="1000" height="495" fill="#FFFFFF"/>
+<text id="element-1" x="9" y="27" font-size="19" fill="#4C6475" font-weight="700" text-anchor="start">Тыс. руб.</text>
+<polyline id="element-2" points="241.000,20.000 277.000,20.000" stroke="#315E88" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text id="element-3" x="288" y="27" font-size="21" fill="#315E88" font-weight="700" text-anchor="start">С1   Правила</text>
+<polyline id="element-4" points="533.000,20.000 569.000,20.000" stroke="#0B6964" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text id="element-5" x="580" y="27" font-size="21" fill="#0B6964" font-weight="700" text-anchor="start">С2   SDD и агент</text>
+<polyline id="element-6" points="93.000,380.000 876.000,380.000" stroke="#CFDCE4" stroke-width="1.3" fill="none" stroke-linejoin="round"/>
+<text id="element-7" x="78" y="387.0" font-size="19" fill="#4C6475" font-weight="400" text-anchor="end">−2 000</text>
+<polyline id="element-8" points="93.000,326.000 876.000,326.000" stroke="#CFDCE4" stroke-width="1.3" fill="none" stroke-linejoin="round"/>
+<text id="element-9" x="78" y="333.0" font-size="19" fill="#4C6475" font-weight="400" text-anchor="end">−1 500</text>
+<polyline id="element-10" points="93.000,272.000 876.000,272.000" stroke="#CFDCE4" stroke-width="1.3" fill="none" stroke-linejoin="round"/>
+<text id="element-11" x="78" y="279.0" font-size="19" fill="#4C6475" font-weight="400" text-anchor="end">−1 000</text>
+<polyline id="element-12" points="93.000,218.000 876.000,218.000" stroke="#CFDCE4" stroke-width="1.3" fill="none" stroke-linejoin="round"/>
+<text id="element-13" x="78" y="225.0" font-size="19" fill="#4C6475" font-weight="400" text-anchor="end">−500</text>
+<polyline id="element-14" points="93.000,164.000 876.000,164.000" stroke="#4C6475" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<text id="element-15" x="78" y="171.0" font-size="19" fill="#4C6475" font-weight="400" text-anchor="end">0</text>
+<polyline id="element-16" points="93.000,110.000 876.000,110.000" stroke="#CFDCE4" stroke-width="1.3" fill="none" stroke-linejoin="round"/>
+<text id="element-17" x="78" y="117.0" font-size="19" fill="#4C6475" font-weight="400" text-anchor="end">500</text>
+<polyline id="element-18" points="93.000,56.000 876.000,56.000" stroke="#CFDCE4" stroke-width="1.3" fill="none" stroke-linejoin="round"/>
+<text id="element-19" x="78" y="63.0" font-size="19" fill="#4C6475" font-weight="400" text-anchor="end">1 000</text>
+<text id="element-20" x="93.0" y="440" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">0</text>
+<polyline id="element-21" points="93.000,412.000 93.000,420.000" stroke="#4C6475" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text id="element-22" x="158.25" y="440" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">3</text>
+<polyline id="element-23" points="158.250,412.000 158.250,420.000" stroke="#4C6475" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text id="element-24" x="223.5" y="440" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">6</text>
+<polyline id="element-25" points="223.500,412.000 223.500,420.000" stroke="#4C6475" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text id="element-26" x="288.75" y="440" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">9</text>
+<polyline id="element-27" points="288.750,412.000 288.750,420.000" stroke="#4C6475" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text id="element-28" x="354.0" y="440" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">12</text>
+<polyline id="element-29" points="354.000,412.000 354.000,420.000" stroke="#4C6475" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text id="element-30" x="419.25" y="440" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">15</text>
+<polyline id="element-31" points="419.250,412.000 419.250,420.000" stroke="#4C6475" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text id="element-32" x="484.5" y="440" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">18</text>
+<polyline id="element-33" points="484.500,412.000 484.500,420.000" stroke="#4C6475" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text id="element-34" x="549.75" y="440" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">21</text>
+<polyline id="element-35" points="549.750,412.000 549.750,420.000" stroke="#4C6475" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text id="element-36" x="615.0" y="440" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">24</text>
+<polyline id="element-37" points="615.000,412.000 615.000,420.000" stroke="#4C6475" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text id="element-38" x="680.25" y="440" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">27</text>
+<polyline id="element-39" points="680.250,412.000 680.250,420.000" stroke="#4C6475" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text id="element-40" x="745.5" y="440" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">30</text>
+<polyline id="element-41" points="745.500,412.000 745.500,420.000" stroke="#4C6475" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text id="element-42" x="810.75" y="440" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">33</text>
+<polyline id="element-43" points="810.750,412.000 810.750,420.000" stroke="#4C6475" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text id="element-44" x="876.0" y="440" font-size="19" fill="#4C6475" font-weight="400" text-anchor="middle">36</text>
+<polyline id="element-45" points="876.000,412.000 876.000,420.000" stroke="#4C6475" stroke-width="1.2" fill="none" stroke-linejoin="round"/>
+<text id="element-46" x="481" y="478" font-size="21" fill="#4C6475" font-weight="700" text-anchor="middle">Месяц от начала проекта</text>
+<polyline id="element-47" points="93.000,403.760 114.750,403.760 136.500,403.760 158.250,403.760 180.000,403.760 201.750,402.788 223.500,401.816 245.250,393.068 267.000,384.320 288.750,375.572 310.500,366.824 332.250,358.076 354.000,349.328 375.750,340.580 397.500,331.832 419.250,323.084 441.000,314.336 462.750,305.588 484.500,296.840 506.250,288.092 528.000,279.344 549.750,270.596 571.500,261.848 593.250,253.100 615.000,244.352 636.750,235.604 658.500,226.856 680.250,218.108 702.000,209.360 723.750,200.612 745.500,191.864 767.250,183.116 789.000,174.368 810.750,165.620 832.500,156.872 854.250,148.124 876.000,145.856" stroke="#315E88" stroke-width="5.2" fill="none" stroke-linejoin="round"/>
+<circle id="element-48" cx="93.0" cy="403.76" r="5.4" fill="#315E88"/>
+<circle id="element-49" cx="354.0" cy="349.328" r="5.4" fill="#315E88"/>
+<circle id="element-50" cx="615.0" cy="244.352" r="5.4" fill="#315E88"/>
+<circle id="element-51" cx="876.0" cy="145.856" r="5.4" fill="#315E88"/>
+<text id="element-52" x="895" y="152.856" font-size="22" fill="#315E88" font-weight="700" text-anchor="start">+168,0</text>
+<circle id="element-53" cx="832.5" cy="156.87199999999999" r="7" fill="#315E88"/>
+<polyline id="element-54" points="832.500,165.872 832.500,217.872 762.500,217.872" stroke="#315E88" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<text id="element-55" x="842.5" y="243.87199999999999" font-size="20" fill="#315E88" font-weight="700" text-anchor="end">34-й месяц</text>
+<polyline id="element-56" points="93.000,387.776 114.750,387.776 136.500,387.776 158.250,387.776 180.000,386.242 201.750,384.709 223.500,373.650 245.250,362.590 267.000,351.531 288.750,340.472 310.500,329.413 332.250,318.354 354.000,307.294 375.750,296.235 397.500,285.176 419.250,274.117 441.000,263.058 462.750,251.998 484.500,240.939 506.250,229.880 528.000,218.821 549.750,207.762 571.500,196.702 593.250,185.643 615.000,174.584 636.750,163.525 658.500,152.466 680.250,141.406 702.000,130.347 723.750,119.288 745.500,108.229 767.250,97.170 789.000,86.110 810.750,75.051 832.500,63.992 854.250,52.933 876.000,48.354" stroke="#0B6964" stroke-width="5.2" fill="none" stroke-linejoin="round"/>
+<circle id="element-57" cx="93.0" cy="387.776" r="5.4" fill="#0B6964"/>
+<circle id="element-58" cx="354.0" cy="307.29439999999994" r="5.4" fill="#0B6964"/>
+<circle id="element-59" cx="615.0" cy="174.58399999999986" r="5.4" fill="#0B6964"/>
+<circle id="element-60" cx="876.0" cy="48.35359999999979" r="5.4" fill="#0B6964"/>
+<text id="element-61" x="895" y="55.35359999999979" font-size="22" fill="#0B6964" font-weight="700" text-anchor="start">+1 070,8</text>
+<circle id="element-62" cx="636.75" cy="163.52479999999986" r="7" fill="#0B6964"/>
+<polyline id="element-63" points="636.750,157.525 636.750,105.525 566.750,105.525" stroke="#0B6964" stroke-width="1.5" fill="none" stroke-linejoin="round"/>
+<text id="element-64" x="624.75" y="95.52479999999986" font-size="20" fill="#0B6964" font-weight="700" text-anchor="end">25-й месяц</text>
+</svg>
