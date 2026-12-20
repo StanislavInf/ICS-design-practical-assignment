@@ -1,0 +1,4 @@
+{
+  "G1": {"subject":"spec.md","role":"Преподаватель","status":"pending","reviewer":"","date":"","revision":"","decision_file":""},
+  "G2": {"subject":"plan.md","role":"Проверяющий план","status":"pending","reviewer":"","date":"","revision":"","decision_file":""}
+}

@@ -9,9 +9,14 @@ import re
 import subprocess
 import xml.etree.ElementTree as ET
 
-S = Path("specs/001-games")
+ROOT = Path(__file__).resolve().parent.parent
+BUILD = ROOT / "tools" / ".build"
+STAGE = ROOT / "Stage 1"
+DIAGRAMS = STAGE / "Диаграммы"
+SOURCES = DIAGRAMS / "Исходники"
+S = STAGE / "SDD"
 SPEC = S / "spec.md"
-GATES = Path("review/gates.json")
+GATES = S / "review" / "gates.json"
 PENDING = "Предварительный проект"
 NAMES = {"UC", "D1", "D2", "D3", "D4"}
 
@@ -52,9 +57,9 @@ def csvbytes(rows):
     return stream.getvalue().encode("utf-8-sig")
 
 def check_graphs():
-    model=json.loads(read("models/model.json"))
-    draw=ET.parse("models/games.drawio")
-    xmi=ET.parse("models/games.xmi")
+    model=json.loads(read(BUILD / "model.json"))
+    draw=ET.parse(SOURCES / "games.drawio")
+    xmi=ET.parse(SOURCES / "games.xmi")
     ids=[e.get("{http://www.omg.org/spec/XMI/20131001}id") for e in xmi.iter() if e.tag!="body"]
     need(None not in ids and len(ids)==len(set(ids)), "Идентификаторы XMI")
     need(set(model)==NAMES=={s.get("id") for s in draw.findall("diagram")}, "Ожидаются UC и D1–D4")
@@ -72,7 +77,7 @@ def check_graphs():
         edges=[(a,b) for a,b,_ in g["edges"]]
         need(edges==[(e.get("source"),e.get("target")) for e in cells if e.get("edge")=="1"],d+" переходы")
         need(all(a in names and b in names for a,b in edges), d+" отсутствует конец связи")
-        code=read("models/"+d+".puml")
+        code=read(SOURCES / (d+".puml"))
         need(code.startswith("@startuml") and code.strip().endswith("@enduml"),d+" исходник")
         if d=="UC":
             continue
@@ -107,12 +112,12 @@ def prepare(save=False):
     processes={r[0].split(".")[0] for r in t[1][0][1:]}
     need(len(e)==len(m)==16 and len(stories)==7 and len(processes)==5, "EARS, история, матрица или процесс пропущены")
     need({r[1] for r in e[1:]}=={"Ubiquitous","Event-driven","Unwanted behaviour","State-driven","Optional"}, "Пять шаблонов EARS")
-    src=" ".join(read("source/case.txt").split())
+    src=" ".join(read(BUILD / "case.txt").split())
     for name in ("Ведение каталога видеоигр","Учёт пользовательских оценок","Подбор видеоигр","Просмотр рекомендаций","Отчётность","на любой платформе","Amazon Video Games"):
         need(name in src,"Проверить исходный кейс, фрагмент «"+name+"»")
     need(len(t[8][0])==7 and len(t[8][1])==6 and len(t[9][0])==5, "KPI, НФТ и проверка ИИ")
     for i,row in enumerate(t[9][1][1:],1):
-        need(row[0]=="P"+str(i) and "## "+row[0]+". " in read("constitution.md"),"Принцип "+row[0])
+        need(row[0]=="P"+str(i) and "## "+row[0]+". " in read(S / "constitution.md"),"Принцип "+row[0])
     need(len(t[9][1])==8, "Семь принципов")
     for n,(req,trace) in enumerate(zip(e[1:],m[1:]),1):
         need(len(trace)==len(req)==7 and all(req) and all(trace),"Заполнить строку "+str(n))
@@ -127,8 +132,9 @@ def prepare(save=False):
     need(used==actions, "Неполный охват действий "+str(actions-used))
     need(all({x[5] for x in m[1:] if x[1]==s}==acs for s,acs in stories.items()), "Покрытие пользовательских историй")
     for name,rows in {"acceptance":e,"traceability":m,"stories":t[0][0],"kpi":t[8][0],"quality":t[8][1],"ai-requirements":t[9][0]}.items():
-        dest=S/(name+".csv")
+        dest=S / "Таблицы" / (name+".csv")
         if save:
+            dest.parent.mkdir(exist_ok=True)
             dest.write_bytes(csvbytes(rows))
         need(dest.exists() and dest.read_bytes()==csvbytes(rows), "Обновить "+name+".csv командой specify")
     return m[1:]
@@ -139,11 +145,11 @@ def approved(code):
         return False
     if not all(info.values()) or not re.fullmatch("[0-9a-f]{7,40}",info["revision"]):
         return False
-    proof=Path(info["decision_file"])
-    if not proof.is_file() or not proof.stat().st_size or proof.resolve()==Path("review/form.md").resolve():
+    proof=ROOT / info["decision_file"]
+    if not proof.is_file() or not proof.stat().st_size or proof.resolve()==GATES.with_name("form.md").resolve():
         return False
     subject=S/("spec.md" if code=="G1" else "plan.md")
-    data=subprocess.run(["git","show",info["revision"]+":"+subject.as_posix()],capture_output=True)
+    data=subprocess.run(["git","show",info["revision"]+":"+subject.relative_to(ROOT).as_posix()],cwd=ROOT,capture_output=True)
     return info["subject"]==subject.name and data.returncode==0 and data.stdout==subject.read_bytes()
 
 def phase(cmd,preview,rows):
@@ -163,7 +169,7 @@ def phase(cmd,preview,rows):
         status=PENDING+". Решение "+gate+" ожидается."
     else:
         status="Сформировано по рассмотренной версии "+prev.name+"."
-    text=read("tools/"+cmd+".template.md").replace("{{status}}",status)
+    text=read(BUILD / (cmd+".template.md")).replace("{{status}}",status)
     text=text.replace("{{hash}}",digest(prev))
     # Условия завершения задач и состав плана берутся из действующей спецификации.
     by_id={a[0]:a for a in tables()[7][0][1:]}
@@ -179,7 +185,7 @@ def phase(cmd,preview,rows):
             text=text.replace("{{"+work+"}}",checks)
     need("{{" not in text, "Не заполнен шаблон "+cmd)
     write(dest,text)
-    print(dest,status)
+    print(dest.relative_to(ROOT),status)
 
 def check(rows):
     for dest,prev in [("plan.md","spec.md"),("tasks.md","plan.md")]:
