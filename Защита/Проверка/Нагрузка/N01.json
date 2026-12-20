@@ -1,0 +1,81 @@
+{
+  "start_utc": "2026-12-20T12:51:23.590+00:00",
+  "end_utc": "2026-12-20T13:06:24.547+00:00",
+  "elapsed_with_drain_s": 900.959,
+  "host": [
+    "Darwin",
+    "arm64",
+    "3.12.0",
+    "3.42.0"
+  ],
+  "entry": "app.api(feed) / Store.feed / in-memory SQLite",
+  "workers": 1,
+  "rate_per_sec": 20,
+  "window_sec": 900,
+  "deadline_ms": 1000,
+  "warmup": 10,
+  "games": 10000,
+  "ratings": 100000,
+  "strategy": "open-loop FIFO; discard at dequeue if wait >= 1 s",
+  "total": {
+    "offered": 18000,
+    "started": 2993,
+    "expired": 15007,
+    "correct": 2993,
+    "success_1s": 3,
+    "late_correct": 2990,
+    "modes": {
+      "cold": 2372,
+      "personal": 621,
+      "expired": 15007
+    },
+    "p50_ms": 1261.6205,
+    "p95_ms": 1323.7357,
+    "p99_ms": 1332.8856,
+    "p95_service_ms": 327.8057,
+    "max_dispatch_ms": 26.1532
+  },
+  "by_profile": {
+    "new": {
+      "offered": 9000,
+      "started": 2372,
+      "expired": 6628,
+      "correct": 2372,
+      "success_1s": 2,
+      "late_correct": 2370,
+      "modes": {
+        "cold": 2372,
+        "expired": 6628
+      },
+      "p50_ms": 1257.4344,
+      "p95_ms": 1282.9365,
+      "p99_ms": 1298.7321,
+      "p95_service_ms": 304.558,
+      "max_dispatch_ms": 26.1532
+    },
+    "alex": {
+      "offered": 9000,
+      "started": 621,
+      "expired": 8379,
+      "correct": 621,
+      "success_1s": 1,
+      "late_correct": 620,
+      "modes": {
+        "personal": 621,
+        "expired": 8379
+      },
+      "p50_ms": 1319.4385,
+      "p95_ms": 1331.8285,
+      "p99_ms": 1351.557,
+      "p95_service_ms": 338.7858,
+      "max_dispatch_ms": 17.7601
+    }
+  },
+  "sha256": {
+    "app.py": "10ff251509addd7f1f0cb436facdd1ed9c8bc16565d965adab5b95fec0c33265",
+    "store.py": "cbfb6d838162f70a7cb0052d686544cb704841e75c78363eaaf9aa4bcab86110",
+    "ranking.py": "0672aeddace7ab30c0d39ebf224fd457af49e6f93a503b7e77c1cb58f63d97e1",
+    "schema.sql": "4455aba20c72392d2b8704600d30e4d406b92510f4b20c34a1ea7d5c5d37cd26",
+    "requests.csv.gz": "91dadea9472294ffad16fd0dd436ec5c1c6bdabb109d32057efad9aecc844da4"
+  }
+}

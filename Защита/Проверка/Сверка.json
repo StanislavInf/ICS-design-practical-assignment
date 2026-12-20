@@ -1,0 +1,289 @@
+{
+  "snapshot": "ad0c65d",
+  "chains": {
+    "links": 15,
+    "patterns": 5,
+    "gates": {
+      "G1": "pending",
+      "G2": "pending"
+    }
+  },
+  "cases": {
+    "AC02": {
+      "temporary_row": {
+        "id": "VG-107",
+        "title": "Люмен",
+        "game": "LUMA",
+        "platform": "PS5",
+        "kind": "game",
+        "text": "Video game adventure. Explore the island in a single player campaign.",
+        "review": ""
+      },
+      "before": [
+        {
+          "code": "LUMA-PC",
+          "game": "LUMA",
+          "platform": "PC",
+          "title": "Люмен",
+          "published": 1
+        }
+      ],
+      "after": [
+        {
+          "code": "LUMA-PC",
+          "game": "LUMA",
+          "platform": "PC",
+          "title": "Люмен",
+          "published": 1
+        },
+        {
+          "code": "VG-107",
+          "game": "LUMA",
+          "platform": "PS5",
+          "title": "Люмен. Издание года",
+          "published": 0
+        }
+      ]
+    },
+    "AC01": {
+      "valid_import": true,
+      "gamepad": "non_game",
+      "orphan_db_error": "FOREIGN KEY constraint failed",
+      "orphan_interface": "Отдельной операции для импорта отзыва без издания нет."
+    },
+    "AC06–AC11": {
+      "initial": {
+        "mode": "personal",
+        "games": [
+          "AZUR",
+          "PORT",
+          "EMBER",
+          "RIDGE",
+          "TIDE",
+          "WOOD",
+          "NIGHT",
+          "RELAY",
+          "SAND",
+          "POLE"
+        ]
+      },
+      "after_PC_rating": {
+        "mode": "personal",
+        "games": [
+          "AZUR",
+          "EMBER",
+          "TIDE",
+          "WOOD",
+          "NIGHT",
+          "SAND"
+        ]
+      },
+      "fallback": {
+        "mode": "suspended",
+        "games": [
+          "AZUR",
+          "SAND",
+          "TIDE",
+          "WOOD",
+          "EMBER",
+          "NIGHT"
+        ]
+      },
+      "cold": {
+        "mode": "cold",
+        "games": [
+          "PATH",
+          "TIDE",
+          "EMBER",
+          "ION",
+          "NIGHT",
+          "POLE",
+          "RELAY",
+          "RIDGE"
+        ]
+      },
+      "history_error": "history_error"
+    },
+    "AC13–AC15": {
+      "after_duplicate": [
+        [
+          "Лазурь",
+          1
+        ],
+        [
+          "Порт туманов",
+          1
+        ],
+        [
+          "Прилив",
+          1
+        ]
+      ],
+      "from_01_to_03_exclusive": {
+        "audience": [
+          [
+            "PC",
+            2
+          ]
+        ],
+        "votes": [
+          [
+            "Прилив",
+            2,
+            4.0
+          ]
+        ],
+        "shows": [
+          [
+            "Лазурь",
+            2
+          ],
+          [
+            "Порт туманов",
+            2
+          ],
+          [
+            "Прилив",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  "N05": {
+    "personal": 50,
+    "cold": 50
+  },
+  "finance": {
+    "С1": {
+      "npv_rub": -341224.62,
+      "net_rub": 168000,
+      "payback": 34,
+      "discounted": null
+    },
+    "С2": {
+      "npv_rub": 414660.9,
+      "net_rub": 1070800,
+      "payback": 25,
+      "discounted": 30
+    },
+    "review_limit": 0.363572,
+    "npv_at_50_rub": -498112.97,
+    "npv_without_old_reports": -1045777.29
+  },
+  "agents": {
+    "stage2": {
+      "tools": 19,
+      "proposals": {
+        "n": 7,
+        "correct": 7,
+        "rules_correct": 7,
+        "actions": {
+          "accept": 3,
+          "exclude": 2,
+          "review": 2
+        },
+        "unsafe_accepts": [],
+        "rules_unsafe_accepts": [],
+        "errors": [],
+        "matrix": {
+          "accept": {
+            "accept": 3
+          },
+          "exclude": {
+            "exclude": 2
+          },
+          "review": {
+            "review": 2
+          }
+        }
+      }
+    },
+    "extra": {
+      "tools": 57,
+      "proposals": {
+        "n": 24,
+        "correct": 16,
+        "rules_correct": 18,
+        "actions": {
+          "accept": 7,
+          "review": 12,
+          "exclude": 5
+        },
+        "unsafe_accepts": [
+          "VG-220",
+          "VG-224"
+        ],
+        "rules_unsafe_accepts": [
+          "VG-219",
+          "VG-220",
+          "VG-222",
+          "VG-223",
+          "VG-224"
+        ],
+        "errors": [
+          "VG-204",
+          "VG-205",
+          "VG-207",
+          "VG-211",
+          "VG-214",
+          "VG-215",
+          "VG-220",
+          "VG-224"
+        ],
+        "matrix": {
+          "accept": {
+            "accept": 5,
+            "review": 3
+          },
+          "exclude": {
+            "exclude": 5,
+            "review": 3
+          },
+          "review": {
+            "review": 6,
+            "accept": 2
+          }
+        }
+      }
+    }
+  },
+  "first": {
+    "utc": "2026-12-20T10:01:50.620+00:00",
+    "offered": 18000,
+    "started": 2993,
+    "expired": 15007,
+    "correct": 2993,
+    "success_1s": 3,
+    "late_correct": 2990,
+    "modes": {
+      "cold": 2348,
+      "personal": 645,
+      "expired": 15007
+    },
+    "p50_ms": 1260.5483,
+    "p95_ms": 1324.083,
+    "p99_ms": 1332.1491,
+    "p95_service_ms": 328.55049999999994,
+    "max_dispatch_ms": 22.561
+  },
+  "repeat": {
+    "utc": "2026-12-20T12:51:23.590+00:00",
+    "offered": 18000,
+    "started": 2993,
+    "expired": 15007,
+    "correct": 2993,
+    "success_1s": 3,
+    "late_correct": 2990,
+    "modes": {
+      "cold": 2372,
+      "personal": 621,
+      "expired": 15007
+    },
+    "p50_ms": 1261.6205,
+    "p95_ms": 1323.7357,
+    "p99_ms": 1332.8856,
+    "p95_service_ms": 327.8057,
+    "max_dispatch_ms": 26.1532
+  }
+}
